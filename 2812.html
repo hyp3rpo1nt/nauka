@@ -1,0 +1,2168 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AKADEMIA MULTIWERSUM — Kompletna Encyklopedia Szkolna Klasy 3–8</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-obsidian: #070913;
+    --glass-bg: rgba(15, 20, 40, 0.68);
+    --glass-border: rgba(255, 255, 255, 0.09);
+  }
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #070913;
+    background-image:
+      radial-gradient(circle at 12% 14%, rgba(99, 102, 241, 0.16) 0%, transparent 38%),
+      radial-gradient(circle at 86% 18%, rgba(16, 185, 129, 0.14) 0%, transparent 40%),
+      radial-gradient(circle at 50% 88%, rgba(244, 63, 94, 0.11) 0%, transparent 45%),
+      linear-gradient(160deg, #070913 0%, #0c1226 48%, #090b1a 100%);
+    background-attachment: fixed;
+    color: #e2e8f0;
+    overflow-x: hidden;
+  }
+  .font-display {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+  .mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .glass-panel {
+    background: var(--glass-bg);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 18px 45px -15px rgba(0, 0, 0, 0.65);
+  }
+  .glass-card {
+    background: linear-gradient(145deg, rgba(19, 25, 49, 0.78), rgba(11, 15, 30, 0.85));
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.24s ease, box-shadow 0.24s ease;
+  }
+  .glass-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(129, 140, 248, 0.45);
+    box-shadow: 0 20px 40px -15px rgba(99, 102, 241, 0.25);
+  }
+  @keyframes borderFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  .animated-border-wrap {
+    position: relative;
+    padding: 2px;
+    border-radius: 1.75rem;
+    background: linear-gradient(120deg, #10b981, #6366f1, #f59e0b, #f43f5e, #34d399);
+    background-size: 300% 300%;
+    animation: borderFlow 7s ease infinite;
+    box-shadow: 0 25px 70px -15px rgba(99, 102, 241, 0.38);
+  }
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    20%, 60% { transform: translateX(-10px); }
+    40%, 80% { transform: translateX(10px); }
+  }
+  .animate-shake {
+    animation: shake 0.4s ease-in-out;
+  }
+  .custom-scroll::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+  .custom-scroll::-webkit-scrollbar-track {
+    background: rgba(7, 9, 19, 0.8);
+  }
+  .custom-scroll::-webkit-scrollbar-thumb {
+    background: rgba(99, 102, 241, 0.35);
+    border-radius: 9999px;
+  }
+  .custom-scroll::-webkit-scrollbar-thumb:hover {
+    background: rgba(52, 211, 153, 0.55);
+  }
+</style>
+</head>
+<body class="min-h-screen custom-scroll selection:bg-emerald-400 selection:text-slate-950">
+
+<div id="lock-screen" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#070913]/95 backdrop-blur-2xl">
+  <div class="w-full max-w-lg animated-border-wrap">
+    <div id="lock-card" class="bg-[#0b0f1f]/95 rounded-[1.65rem] p-7 sm:p-9 text-center">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-500/15 border border-indigo-400/30 text-indigo-300 text-xs font-bold tracking-wider uppercase mb-5">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+        Dostęp Chroniony • Klasy 3–8
+      </div>
+
+      <h1 class="font-display text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-tight mb-2">
+        AKADEMIA MULTIWERSUM
+      </h1>
+      <p class="text-xs sm:text-sm font-semibold text-emerald-400 uppercase tracking-widest mb-4">
+        Kompletna Encyklopedia Szkolna Klasy 3–8
+      </p>
+      <p class="text-slate-400 text-sm mb-6 leading-relaxed">
+        Wprowadź czterocyfrowy kod autoryzacji, aby otworzyć pełną podstawę programową ze wszystkimi działami i tematami z 12 światów kreskówek.
+      </p>
+
+      <div class="grid grid-cols-3 gap-2.5 mb-6">
+        <div class="rounded-2xl bg-slate-900/90 border border-white/10 p-3">
+          <div id="lock-stat-topics" class="font-display text-xl sm:text-2xl font-extrabold text-emerald-400">430+</div>
+          <div class="text-[11px] text-slate-400 font-medium">Pełnych lekcji</div>
+        </div>
+        <div class="rounded-2xl bg-slate-900/90 border border-white/10 p-3">
+          <div class="font-display text-xl sm:text-2xl font-extrabold text-indigo-400">6 Klas</div>
+          <div class="text-[11px] text-slate-400 font-medium">Zakres 3–8 SP</div>
+        </div>
+        <div class="rounded-2xl bg-slate-900/90 border border-white/10 p-3">
+          <div class="font-display text-xl sm:text-2xl font-extrabold text-amber-400">12 Światów</div>
+          <div class="text-[11px] text-slate-400 font-medium">Ekip z bajek</div>
+        </div>
+      </div>
+
+      <form id="lock-form" class="space-y-4">
+        <div class="relative">
+          <input
+            id="password-input"
+            type="password"
+            inputmode="numeric"
+            maxlength="8"
+            autocomplete="off"
+            placeholder="••••"
+            class="w-full text-center mono text-3xl tracking-[0.55em] font-bold bg-slate-950/90 border-2 border-slate-700/80 focus:border-emerald-400 focus:outline-none rounded-2xl py-4 px-12 text-emerald-400 placeholder-slate-600 transition"
+          />
+          <button
+            type="button"
+            onclick="clearPasswordInput()"
+            title="Wyczyść kod"
+            class="absolute right-3 top-1/2 -translate-y-1/2 px-2.5 py-1.5 rounded-xl bg-slate-800/90 hover:bg-slate-700 text-slate-300 text-xs font-bold transition cursor-pointer"
+          >
+            Wyczyść
+          </button>
+        </div>
+
+        <div id="lock-error" class="hidden text-rose-300 text-sm font-semibold bg-rose-500/15 border border-rose-500/35 rounded-xl py-2.5 px-3">
+          Błędny kod dostępu! Podaj prawidłowe hasło, aby wejść do bazy.
+        </div>
+
+        <button
+          type="submit"
+          class="w-full py-3.5 px-6 rounded-2xl font-extrabold text-slate-950 bg-gradient-to-r from-emerald-400 via-teal-300 to-amber-300 hover:brightness-110 active:scale-[0.99] transition shadow-lg shadow-emerald-500/25 cursor-pointer"
+        >
+          Wejdź do Encyklopedii
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div id="app-container" class="hidden min-h-screen flex flex-col">
+  <header class="sticky top-0 z-30 glass-panel border-x-0 border-t-0">
+    <div class="max-w-[1520px] mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3.5 cursor-pointer" onclick="resetToCatalog()">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-emerald-400 via-indigo-500 to-amber-400 p-[2px] shadow-lg shadow-indigo-500/20">
+          <div class="w-full h-full rounded-[14px] bg-[#090d1e] flex items-center justify-center font-display font-extrabold text-sm text-white">
+            3–8
+          </div>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <h1 class="font-display text-base sm:text-lg font-extrabold text-white tracking-tight">AKADEMIA MULTIWERSUM</h1>
+            <span class="hidden md:inline-block px-2.5 py-0.5 text-[10px] font-bold rounded-full bg-amber-400/15 text-amber-300 border border-amber-400/30">ENCYKLOPEDIA SZKOLNA</span>
+          </div>
+          <p class="text-[11px] text-slate-400">Kompletna podstawa programowa klas 3–8 • Wszystkie działy i tematy</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <div class="flex items-center gap-3 bg-slate-950/75 border border-white/10 rounded-2xl px-3.5 py-2">
+          <div>
+            <div class="text-[10px] uppercase tracking-wider text-slate-400 font-bold">Postęp całkowity</div>
+            <div id="global-progress-text" class="text-xs sm:text-sm font-extrabold text-emerald-400 mono">0 / 0 (0%)</div>
+          </div>
+          <div class="w-16 sm:w-24 h-2.5 bg-slate-800 rounded-full overflow-hidden">
+            <div id="global-progress-bar" class="h-full bg-gradient-to-r from-emerald-400 via-indigo-400 to-amber-400 transition-all duration-300" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <button onclick="lockSession()" title="Zablokuj sesję" class="p-2.5 rounded-2xl bg-slate-950/75 hover:bg-rose-500/20 border border-white/10 hover:border-rose-400/40 text-slate-300 hover:text-rose-300 transition cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="flex-1 max-w-[1520px] w-full mx-auto flex flex-col lg:flex-row">
+    <aside class="w-full lg:w-[340px] xl:w-[370px] shrink-0 border-b lg:border-b-0 lg:border-r border-white/10 bg-[#080b18]/75 backdrop-blur-xl p-4 sm:p-5 space-y-5">
+      <div>
+        <div class="flex items-center justify-between mb-2.5">
+          <span class="text-[11px] font-extrabold uppercase tracking-wider text-indigo-300">1. Wybierz klasę</span>
+          <span id="grade-progress-badge" class="text-[11px] font-bold text-emerald-400 mono"></span>
+        </div>
+        <div id="grade-selector" class="grid grid-cols-3 sm:grid-cols-6 lg:grid-cols-3 gap-2"></div>
+      </div>
+
+      <div class="space-y-2.5">
+        <div class="text-[11px] font-extrabold uppercase tracking-wider text-indigo-300">2. Szukaj i filtruj</div>
+        <div class="relative">
+          <input
+            id="sidebar-search"
+            type="text"
+            placeholder="Szukaj tematu, wzoru, postaci..."
+            class="w-full bg-slate-950/90 border border-white/10 focus:border-emerald-400 focus:outline-none rounded-2xl py-2.5 pl-9 pr-3.5 text-xs sm:text-sm text-white placeholder-slate-500 transition"
+          />
+          <svg class="w-4 h-4 text-slate-400 absolute left-3 top-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/>
+          </svg>
+        </div>
+
+        <div class="flex items-center justify-between gap-2 text-xs">
+          <label class="inline-flex items-center gap-2 text-slate-300 cursor-pointer select-none">
+            <input id="search-all-grades" type="checkbox" checked class="rounded border-slate-600 bg-slate-900 text-emerald-400 focus:ring-0">
+            <span>Szukaj we wszystkich klasach</span>
+          </label>
+        </div>
+
+        <div id="status-filter-bar" class="grid grid-cols-3 gap-1.5 bg-slate-950/80 p-1 rounded-2xl border border-white/10">
+          <button onclick="setStatusFilter('all')" data-filter="all" class="filter-btn py-1.5 px-2 rounded-xl text-[11px] font-bold transition cursor-pointer bg-indigo-500 text-white">Wszystkie</button>
+          <button onclick="setStatusFilter('unmastered')" data-filter="unmastered" class="filter-btn py-1.5 px-2 rounded-xl text-[11px] font-bold transition cursor-pointer text-slate-400 hover:text-white">Nieopanowane</button>
+          <button onclick="setStatusFilter('mastered')" data-filter="mastered" class="filter-btn py-1.5 px-2 rounded-xl text-[11px] font-bold transition cursor-pointer text-slate-400 hover:text-white">Opanowane</button>
+        </div>
+      </div>
+
+      <div>
+        <div class="text-[11px] font-extrabold uppercase tracking-wider text-indigo-300 mb-2.5">3. Przedmioty i światy bajek</div>
+        <div id="subject-selector" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-2"></div>
+      </div>
+    </aside>
+
+    <main class="flex-1 p-4 sm:p-6 lg:p-8 min-w-0">
+      <div id="catalog-view" class="space-y-6">
+        <div id="subject-banner" class="glass-panel rounded-3xl p-6 sm:p-8 transition-all"></div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h2 id="topics-list-heading" class="font-display text-lg sm:text-xl font-extrabold text-white"></h2>
+          <span id="topics-counter" class="px-3.5 py-1 rounded-full bg-slate-900/90 border border-white/10 text-xs font-bold text-amber-300 mono"></span>
+        </div>
+
+        <div id="topics-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5"></div>
+      </div>
+
+      <div id="lesson-view" class="hidden space-y-6 max-w-4xl">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <button onclick="backToTopics()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl glass-panel hover:border-indigo-400/50 text-sm font-bold text-white transition cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+            </svg>
+            Wróć do spisu tematów
+          </button>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="prev-lesson-btn" onclick="navigateLesson(-1)" class="px-3.5 py-2.5 rounded-2xl glass-panel hover:border-white/25 text-xs sm:text-sm font-bold text-slate-200 disabled:opacity-35 disabled:pointer-events-none transition cursor-pointer">
+              ← Poprzedni temat
+            </button>
+            <button id="next-lesson-btn" onclick="navigateLesson(1)" class="px-3.5 py-2.5 rounded-2xl glass-panel hover:border-white/25 text-xs sm:text-sm font-bold text-slate-200 disabled:opacity-35 disabled:pointer-events-none transition cursor-pointer">
+              Następny temat →
+            </button>
+            <button id="toggle-mastered-btn" onclick="toggleMastered()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold border transition cursor-pointer"></button>
+          </div>
+        </div>
+
+        <div id="lesson-body" class="space-y-6"></div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<script>
+const MENTORS = {
+  'Matematyka': {
+    show: 'Rick i Morty',
+    duo: 'Rick Sanchez i Morty Smith',
+    accent: '#10b981',
+    avatar: '🧪',
+    speakerA: 'Rick Sanchez',
+    speakerB: 'Morty Smith',
+    iconA: '🧪',
+    iconB: '😰',
+    styleA: 'Słuchaj uważnie, Morty! W całym multiwersum matematyka to jedyny język, w którym wszechświat nie kłamie. Otwieramy portal wprost do sedna tego tematu — bez zbędnego lania wody, same konkrety na sprawdzian!',
+    styleB: 'O rety, Rick, ale czy to na pewno zadziała na kartkówce?! Dobra, rozpiszmy każdy wzór krok po kroku i zobaczmy, gdzie nauczyciele najczęściej zastawiają pułapki!'
+  },
+  'Fizyka': {
+    show: 'Fineasz i Ferb',
+    duo: 'Fineasz, Ferb i Doktor Dundersztyc',
+    accent: '#f59e0b',
+    avatar: '🚀',
+    speakerA: 'Fineasz Flynn',
+    speakerB: 'Doktor Dundersztyc (i Ferb)',
+    iconA: '📐',
+    iconB: '⚙️',
+    styleA: 'Ferb, już wiem, co dzisiaj zrobimy! Zbudujemy gigantyczny symulator zjawisk fizycznych na podwórku i przetestujemy w praktyce każdą zasadę z dzisiejszej lekcji!',
+    styleB: 'Oto mój najnowszy Fizyko-Inator! Niestety Perry Dziobak znów wcisnął przycisk autodestrukcji, więc zanim wybuchnie, sprawdźmy dokładnie jednostki układu SI i wszystkie wzory na sprawdzian!'
+  },
+  'Chemia': {
+    show: 'Laboratorium Dextera',
+    duo: 'Dexter i Dee Dee',
+    accent: '#06b6d4',
+    avatar: '⚗️',
+    speakerA: 'Dexter',
+    speakerB: 'Dee Dee',
+    iconA: '🥽',
+    iconB: '🎀',
+    styleA: 'Witaj w moim tajnym laboratorium! Załóż okulary ochronne — dzisiaj przeprowadzimy precyzyjną analizę reakcji, wiązań i obliczeń stechiometrycznych z dokładnością co do jednego atomu!',
+    styleB: 'Ooo, Dexter, a co robi ten kolorowy przycisk?! Ups! Skoro już wszystko bulgocze w kolbach, wytłumaczmy to tak prosto, żeby każdy zgarnął piątkę ze sprawdzianu!'
+  },
+  'Biologia': {
+    show: 'Magiczny Autobus',
+    duo: 'Pani Loczek i ekipa',
+    accent: '#22c55e',
+    avatar: '🚌',
+    speakerA: 'Pani Loczek',
+    speakerB: 'Arnold i Wanda',
+    iconA: '🧬',
+    iconB: '🔬',
+    styleA: 'Wsiadajcie do autobusu, dzieciaki! Dzisiaj zmniejszamy się do rozmiarów mikroskopowych i wjeżdżamy w sam środek żywych organizmów, komórek i procesów biologicznych!',
+    styleB: 'Pani Loczek, znowu jedziemy prosto w środek układu albo podwójnej helisy?! W takim razie notujemy wszystkie nazwy, funkcje i porównania, bo na sprawdzianie będzie o tym głośno!'
+  },
+  'Przyroda': {
+    show: 'Pora na przygodę',
+    duo: 'Finn i Jake',
+    accent: '#38bdf8',
+    avatar: '⚔️',
+    speakerA: 'Finn Człowiek',
+    speakerB: 'Pies Jake',
+    iconA: '🗡️',
+    iconB: '🐕',
+    styleA: 'Matematyczne! Wyruszamy na wielką wyprawę po Krainie Ooo i całej planecie Ziemi, żeby zbadać wszystkie tajemnice przyrody, pogody, map i ludzkiego organizmu!',
+    styleB: '*Rozciąga się w kształt wielkiego kompasu i lupy* Spokojnie stary, mam nosa do przyrody! Rozgryziemy ten dział tak dokładnie, że żaden sprawdzian nas nie zaskoczy!'
+  },
+  'Przyroda i Świat': {
+    show: 'Wodogrzmoty Małe',
+    duo: 'Dipper i Mabel Pines',
+    accent: '#a855f7',
+    avatar: '🌲',
+    speakerA: 'Dipper Pines',
+    speakerB: 'Mabel Pines',
+    iconA: '📘',
+    iconB: '🌟',
+    styleA: 'Spójrz w Dziennik numer 3, Mabel! Znalazłem tu kompletne zapiski o otaczającym nas świecie, roślinach, zwierzętach, pogodzie i bezpieczeństwie. Musimy to dokładnie zbadać!',
+    styleB: 'Przykleiłam tu już brokatowe naklejki przy najważniejszych zasadach! Z takim zestawem wiedzy na sprawdzianie pójdzie nam lepiej niż w Tajemniczej Chacie!'
+  },
+  'Geografia': {
+    show: 'Awatar: Legenda Aanga',
+    duo: 'Aang, Katara i Sokka',
+    accent: '#14b8a6',
+    avatar: '🌊',
+    speakerA: 'Aang i Katara',
+    speakerB: 'Sokka',
+    iconA: '🌪️',
+    iconB: '🗺️',
+    styleA: 'Woda, Ziemia, Ogień i Powietrze — wszystkie żywioły kształtują rzeźbę terenu, klimat i krajobrazy naszej planety. Wzbijmy się na Appie, aby spojrzeć na mapę świata z lotu ptaka!',
+    styleB: 'Hej, to JA jestem tutaj strategiem od map, współrzędnych i skali! Wyciągam zwoje geograficzne i pokazuję dokładnie, jak nie pogubić się w obliczeniach i nazwach na mapie!'
+  },
+  'Historia': {
+    show: 'Pan Peabody i Sherman',
+    duo: 'Pan Peabody i Sherman',
+    accent: '#eab308',
+    avatar: '⏳',
+    speakerA: 'Pan Peabody',
+    speakerB: 'Sherman',
+    iconA: '🐕',
+    iconB: '🏛️',
+    styleA: 'Wsiadaj do wehikułu czasu WABAC, Sherman! Ustawiam współrzędne chronologiczne, abyśmy na własne oczy zobaczyli przyczyny, przebieg i skutki najważniejszych wydarzeń historycznych.',
+    styleB: 'Panie Peabody, już zapisuję najważniejsze daty, władców i traktaty w moim notatniku! Dzięki temu na sprawdzianie z historii nie pomylimy żadnego wieku ani bitwy!'
+  },
+  'Język Polski': {
+    show: 'Shrek',
+    duo: 'Shrek, Osioł i Kot w Butach',
+    accent: '#84cc16',
+    avatar: '📖',
+    speakerA: 'Shrek',
+    speakerB: 'Osioł i Kot w Butach',
+    iconA: '🧅',
+    iconB: '🫏',
+    styleA: 'Posłuchaj mnie uważnie: literatura i gramatyka są jak cebula — mają warstwy! Jeśli zedrzesz tylko pierwszą warstwę, nic nie zrozumiesz. Musimy dokopać się do samego środka utworu i reguł językowych!',
+    styleB: 'Ja! Ja chcę tłumaczyć środki stylistyczne i części mowy! A Kot w Butach już ostrzy pazurki na błędy ortograficzne i interpunkcyjne, żeby nikt nie stracił punktów na wypracowaniu!'
+  },
+  'WOS': {
+    show: 'Pingwiny z Madagaskaru',
+    duo: 'Skipper, Kowalski, Rico i Szeregowy',
+    accent: '#f43f5e',
+    avatar: '🐧',
+    speakerA: 'Skipper',
+    speakerB: 'Kowalski',
+    iconA: '🕶️',
+    iconB: '📋',
+    styleA: 'Baczność, oddział! Dzisiejsza misja kryptonim „Obywatel”: przenikamy w struktury państwa, prawa, demokracji i samorządu. Kowalski, opcje i pełny raport taktyczny!',
+    styleB: 'Według moich obliczeń, Skipperze, opanowanie wszystkich przepisów konstytucyjnych, zasad wyborczych i praw człowieka daje 99,8% skuteczności na sprawdzianie z WOS-u!'
+  },
+  'Język Angielski': {
+    show: 'Scooby-Doo',
+    duo: 'Scooby-Doo, Kudłaty i Velma',
+    accent: '#fb923c',
+    avatar: '🔍',
+    speakerA: 'Velma Dinkley',
+    speakerB: 'Kudłaty i Scooby-Doo',
+    iconA: '🔎',
+    iconB: '🐕‍🦺',
+    styleA: 'Rany! Wszystkie wskazówki gramatyczne prowadzą prosto do rozwiązania tej zagadki językowej! Sprawdźmy budowę zdań, operatory, określenia czasu i wyjątki!',
+    styleB: 'Rany Julek, Scooby! Za każdą bezbłędnie rozwiązaną transformację i quiz należy nam się podwójna porcja Scooby-Chrupek! Zabierajmy się do roboty!'
+  },
+  'Informatyka': {
+    show: 'Niesamowity świat Gumballa',
+    duo: 'Gumball i Darwin',
+    accent: '#ec4899',
+    avatar: '💻',
+    speakerA: 'Gumball Watterson',
+    speakerB: 'Darwin Watterson',
+    iconA: '🐱',
+    iconB: '🐠',
+    styleA: 'Darwin, internet w Elmore znowu szaleje! Musimy opanować algorytmy, kodowanie, arkusze kalkulacyjne i cyberbezpieczeństwo, zanim pani Małpiszon zrobi nam niezapowiedzianą kartkówkę!',
+    styleB: 'Spokojnie Gumball, przeanalizujmy każdy blok kodu, formułę i zasadę krok po kroku — logicznie i bez błędów składniowych!'
+  }
+};
+
+const SYLLABUS_TOPICS = {
+  3: {
+    'Język Polski': [
+      'Alfabet, samogłoski i spółgłoski oraz podział na sylaby',
+      'Ortografia: ó i u wymienne oraz niewymienne',
+      'Ortografia: rz i ż po spółgłoskach oraz wymienne',
+      'Ortografia: ch i h oraz pisownia „nie” z czasownikami i rzeczownikami',
+      'Rzeczownik (kto? co?) – liczba pojedyncza i mnoga, rodzaje',
+      'Czasownik (co robi? co się z nim dzieje?) – czasy teraźniejszy, przeszły i przyszły',
+      'Przymiotnik (jaki? jaka? jakie?) – opisywanie przedmiotów i postaci',
+      'Zdanie oznajmujące, pytające i rozkazujące oraz wielka litera w nazwach własnych',
+      'Redagowanie krótkich form: list, zaproszenie, życzenia, ogłoszenie i opis',
+      'Lektury i elementy świata przedstawionego: bohaterowie, czas, miejsce, morał baśni i legend'
+    ],
+    'Matematyka': [
+      'Liczby w zakresie 1000 – zapisywanie, porównywanie, setki, dziesiątki i jedności',
+      'Dodawanie i odejmowanie w pamięci oraz sposobem pisemnym w zakresie 1000',
+      'Tabliczka mnożenia i dzielenia do 100 – pełna biegłość i działania odwrotne',
+      'Kolejność wykonywania działań oraz nawiasy okrągłe',
+      'Zadania tekstowe złożone (jednodziałaniowe i dwudziałaniowe z porównywaniem różnicowym i ilorazowym)',
+      'Mierzenie długości (mm, cm, dm, m, km) oraz obliczanie obwodów figur',
+      'Waga i masa (dekagram, kilogram, tona) oraz pojemność (litr, mililitr)',
+      'Zegar, kalendarz i obliczenia zegarowe oraz kalendarzowe (kwartały, wieki, liczby rzymskie I–XII)',
+      'Obliczenia pieniężne (złote i grosze, reszta, zakupy, budżet)',
+      'Figury geometryczne: punkt, odcinek, prosta, kąt prosty, kwadrat, prostokąt, trójkąt i koło'
+    ],
+    'Przyroda i Świat': [
+      'Kierunki geograficzne (N, S, E, W), kompas i czytanie prostego planu',
+      'Pogoda i jej składniki (temperatura, opady, wiatr, ciśnienie, chmury) oraz cztery pory roku',
+      'Rośliny wokół nas: budowa rośliny, drzewa liściaste i iglaste, rośliny uprawne',
+      'Zwierzęta leśne, polne, wodne i domowe – przystosowania do środowiska i zimy',
+      'Warstwy lasu i zasady ochrony przyrody (parki narodowe, recykling, segregacja)',
+      'Człowiek i zdrowie: zmysły, zdrowe odżywianie, higiena i ruch',
+      'Bezpieczeństwo na drodze (znaki drogowe, przejście dla pieszych, karta rowerowa – podstawy) i numery alarmowe',
+      'Polska – nasza ojczyzna: stolica, największe rzeki, góry, morze, symbole narodowe i sąsiedzi'
+    ],
+    'Język Angielski': [
+      'Powitania, przedstawianie się, kraje i narodowości (Verb „to be”)',
+      'Liczebniki 1–100, kolory i przybory szkolne (Singular & Plural, a/an)',
+      'Rodzina i przyjaciele (Have got / Has got, zaimki dzierżawcze)',
+      'Części ciała, wygląd zewnętrzny i ubrania',
+      'Zwierzęta domowe, gospodarskie i dzikie oraz czasownik modalny „can / can\'t”',
+      'Jedzenie, napoje, owoce i warzywa (I like / I don\'t like)',
+      'Dom, pokoje, meble oraz przyimki miejsca (in, on, under, behind, next to)',
+      'Dni tygodnia, miesiące, pogoda i codzienne czynności (Present Continuous – podstawy)'
+    ],
+    'Informatyka': [
+      'Budowa komputera i urządzenia peryferjne (wejścia i wyjścia)',
+      'Bezpieczeństwo w sieci, silne hasła i netykieta',
+      'Edytor grafiki Paint: narzędzia, kształty, warstwy i symetria',
+      'Edytor tekstu: pisanie, formatowanie czcionki, polskie znaki i wstawianie obrazów',
+      'Podstawy algorytmiki: sekwencje poleceń, powtórzenia (pętle) i układanie instrukcji',
+      'Wstęp do programowania wizualnego w Scratchu (duszki, tła, ruch i dźwięk)'
+    ]
+  },
+  4: {
+    'Język Polski': [
+      'Świat przedstawiony utworu literackiego: bohater, narrator, fabuła, wątek, czas i miejsce',
+      'Mitologia grecka (Prometeusz, Dedal i Ikar, Syzyf, Demeter i Kora) oraz związki frazeologiczne z mitologii',
+      'Baśń, legenda i podanie – cechy gatunkowe i elementy fantastyczne',
+      'Budowa wiersza: wers, zwrotka (strofa), rym, rytm, podmiot liryczny i środki poetyckie (epitet, porównanie, uosobienie, ożywienie)',
+      'Części mowy odmienne: rzeczownik (przypadki, rodzaje, liczby) oraz czasownik (osoby, liczby, czasy, bezokolicznik)',
+      'Części mowy odmienne: przymiotnik (stopniowanie regularne i nieregularne), liczebnik i zaimek',
+      'Części mowy nieodmienne: przysłówek, przyimek, spójnik, wykrzyknik i partykuła',
+      'Wypowiedzenie: zdanie pojedyncze (podmiot i orzeczenie), równoważnik zdania, zdanie złożone',
+      'Kompletny przewodnik po ortografii i interpunkcji (ó/u, rz/ż, ch/h, wielkie litery, przecinek przed spójnikami)',
+      'Sztuka pisania: opis przedmiotu, opis postaci, list oficjalny i nieoficjalny, zaproszenie i notatka'
+    ],
+    'Matematyka': [
+      'System dziesiątkowy, duże liczby naturalne, oś liczbowa i szacowanie wyników',
+      'System rzymski – zapisywanie i odczytywanie liczb do 3000 (I, V, X, L, C, D, M)',
+      'Pisemne dodawanie i odejmowanie dużych liczb naturalnych wraz ze sprawdzeniem',
+      'Pisemne mnożenie i dzielenie przez liczby jednocyfrowe i wielocyfrowe (z resztą i bez reszty)',
+      'Potęgowanie liczb naturalnych (kwadraty i sześciany liczb) oraz kolejność wykonywania działań',
+      'Podzielność liczb naturalnych: cechy podzielności przez 2, 3, 4, 5, 9, 10 i 100',
+      'Ułamki zwykłe: budowa ułamka, skracanie i rozszerzanie, liczby mieszane i ułamki niewłaściwe',
+      'Dodawanie i odejmowanie ułamków zwykłych o jednakowych mianownikach',
+      'Ułamki dziesiętne: zapisywanie, porównywanie, dodawanie i odejmowanie pisemne',
+      'Geometria płaska: prosta, półprosta, odcinek, kąty (ostry, prosty, rozwarty, półpełny, pełny), prostokąt, kwadrat, pole i obwód oraz skala na planie i mapie'
+    ],
+    'Przyroda': [
+      'Obserwacje przyrodnicze, przyrządy badawcze i metoda naukowa',
+      'Orientacja w terenie: widnokrąg, kierunki główne i pośrednie, wyznaczanie północy i czytanie mapy ze skalą',
+      'Pogoda, klimat i ruchy Ziemi (następstwo dnia i nocy oraz pór roku)',
+      'Substancje wokół nas: stany skupienia wody, krążenie wody w przyrodzie i właściwości ciał',
+      'Budowa i czynności życiowe organizmu człowieka: układ pokarmowy i zdrowe odżywianie',
+      'Układ krwionośny i układ oddechowy człowieka – higiena i profilaktyka',
+      'Układ ruchu (szkielet i mięśnie), układ nerwowy oraz narządy zmysłów (oko i ucho)',
+      'Dojrzewanie płciowe, higiena osobista, profilaktyka uzależnień i pierwsza pomoc',
+      'Krajobrazy Polski: nadmorski, pojezierzy, nizinny, wyżynny i wysokogórski',
+      'Ekosystemy lądowe i wodne (las, łąka, pole, jezioro, rzeka) oraz ochrona przyrody'
+    ],
+    'Historia': [
+      'Czym jest historia? Źródła historyczne (materialne, pisane, ikonograficzne), chronologia i oś czasu',
+      'Początki państwa polskiego: Mieszko I, Dobrawa, chrzest Polski w 966 r. i zjazd gnieźnieński',
+      'Bolesław Chrobry – pierwszy król Polski (1025 r.) oraz kryzys i odbudowa państwa (Kazimierz Odnowiciel, Bolesław Śmiały)',
+      'Rozbicie dzielnicowe Polski (testament Krzywoustego 1138 r.), sprowadzenie Krzyżaków i zjednoczenie przez Władysława Łokietka',
+      'Kazimierz Wielki – „zastał Polskę drewnianą, a zostawił murowaną” (reformy, Akademia Krakowska 1364 r.)',
+      'Jadwiga, Władysław Jagiełło, unia polsko-litewska (1385 r.) i wielka wojna z Zakonem Krzyżackim (bitwa pod Grunwaldem 1410 r.)',
+      'Złoty wiek Polski: Mikołaj Kopernik, Jan Kochanowski, Jan Zamoyski i wielkie odkrycia',
+      'Bohaterowie XVII wieku: Jan Karol Chodkiewicz, Stefan Czarniecki, obrona Jasnej Góry i Jan III Sobieski pod Wiedniem (1683 r.)',
+      'Upadek Rzeczypospolitej i walka o niepodległość: Tadeusz Kościuszko, rozbiory Polski, Józef Wybicki i Legiony Dąbrowskiego, Józef Piłsudski, Szare Szeregi i Jan Paweł II'
+    ],
+    'Język Angielski': [
+      'Czasownik „to be” oraz „have got” we wszystkich formach (zdania twierdzące, przeczenia, pytania)',
+      'Konstrukcja „There is / There are” oraz rzeczowniki policzalne i niepoliczalne (some, any, much, many)',
+      'Czas Present Simple – rutyna dnia codziennego, przysłówki częstotliwości i końcówka -s/-es',
+      'Czas Present Continuous – czynności dziejące się teraz oraz porównanie z Present Simple',
+      'Czasowniki modalne: can (umiejętności i prośby) oraz must / mustn\'t (nakazy i zakazy)',
+      'Stopniowanie przymiotników (Comparative and Superlative) – krótkie, długie i nieregularne',
+      'Czas Past Simple czasownika „to be” (was / were) oraz wprowadzenie do czasowników regularnych (-ed)',
+      'Słówka pytające (Who, What, Where, When, Why, How often) i pisanie krótkiego e-maila'
+    ],
+    'Informatyka': [
+      'Historia komputerów, system binarny (0 i 1) i jednostki pamięci (B, KB, MB, GB, TB)',
+      'Zarządzanie plikami i folderami, rozszerzenia plików oraz kompresja ZIP',
+      'Zaawansowane rysowanie w programie graficznym – przekształcenia, tekst i warstwy',
+      'Edytor tekstu MS Word / Writer – formatowanie akapitów, listy punktowane, tabele i skróty klawiszowe',
+      'Programowanie w Scratchu: zmienne, komunikaty między duszkami i wyrażenia logiczne',
+      'Programowanie w Scratchu: warunki (jeżeli... to... w przeciwnym razie...) i pętle zagnieżdżone',
+      'Bezpieczeństwo cyfrowe, prawa autorskie, licencje Creative Commons i wiarygodność informacji w sieci'
+    ]
+  },
+  5: {
+    'Język Polski': [
+      'Liryka, epika i dramat – rozpoznawanie rodzajów literackich oraz ich cech',
+      'Mitologia i Biblia w kulturze: przypowieści ewangeliczne, stworzenie świata i frazeologizmy biblijne',
+      'Podmiot liryczny, adresat liryczny i bogaty zestaw środków stylistycznych (metafora, apostrofa, wyliczenie, wyraz dźwiękonaśladowczy, powtórzenie)',
+      'Odmiana rzeczownika przez przypadki – tematy oboczne, końcówki fleksyjne i rzeczowniki nieodmienne',
+      'Czasownik: forma osobowa i nieosobowa, tryby (oznajmujący, rozkazujący, przypuszczający) oraz strona czynna i bierna',
+      'Liczebnik (główny, porządkowy, zbiorowy, ułamkowy) oraz zaimek (rzeczowny, przymiotny, liczebny, przysłowny)',
+      'Składnia zdania pojedynczego: podmiot (gramatyczny, szeregowy, domyślny) i orzeczenie (czasownikowe i imienne)',
+      'Określenia w zdaniu pojedynczym: przydawka, dopełnienie i okolicznik oraz wykres zdania',
+      'Zdanie złożone współrzędnie (łączne, rozłączne, przeciwstawne, wynikowe) i interpunkcja',
+      'Wypowiedzi pisemne: opowiadanie twórcze z dialogiem, pamiętnik, dziennik oraz sprawozdanie'
+    ],
+    'Matematyka': [
+      'Działania na liczbach naturalnych, kolejność działań, podzielność i liczby pierwsze oraz złożone',
+      'Rozkład liczby na czynniki pierwsze, NWD (Największy Wspólny Dzielnik) i NWW (Najmniejsza Wspólna Wielokrotność)',
+      'Ułamki zwykłe: skracanie, rozszerzanie, sprowadzanie do wspólnego mianownika i porównywanie',
+      'Dodawanie i odejmowanie ułamków zwykłych i liczb mieszanych o różnych mianownikach',
+      'Mnożenie i dzielenie ułamków zwykłych i liczb mieszanych oraz ułamki piętrowe',
+      'Ułamki dziesiętne: zamiana ułamków zwykłych na dziesiętne i odwrotnie, zaokrąglanie liczb',
+      'Wszystkie cztery działania na ułamkach dziesiętnych (dodawanie, odejmowanie, mnożenie i dzielenie pisemne)',
+      'Kąty przyległe, wierzchołkowe, odpowiadające i naprzemianległe przy prostych równoległych',
+      'Trójkąty: rodzaje trójkątów ze względu na boki i kąty, suma kątów w trójkącie (180°) i nierówność trójkąta',
+      'Czworokąty (prostokąt, kwadrat, równoległobok, romb, trapez) – własności przekątnych, obwody i pola powierzchni',
+      'Liczby całkowite (dodatnie i ujemne): oś liczbowa, wartość bezwzględna, dodawanie i odejmowanie liczb całkowitych'
+    ],
+    'Biologia': [
+      'Biologia jako nauka – dziedziny biologii, metody badań, obserwacja i doświadczenie (próba badawcza i kontrolna)',
+      'Budowa i obsługa mikroskopu optycznego oraz obliczanie powiększenia obrazu',
+      'Skład chemiczny organizmów (woda, sole mineralne, białka, cukry, tłuszcze, kwasy nukleinowe)',
+      'Budowa i funkcje komórki zwierzęcej, roślinnej, grzybowej i bakteryjnej – porównanie organelli',
+      'Czynności życiowe organizmów: odżywianie samożywne (fotosynteza) i cudzożywne oraz oddychanie komórkowe',
+      'Klasyfikacja organizmów (systematyka Karola Linneusza, królestwa, gatunek, nazwa dwuczłonowa i klucze do oznaczania)',
+      'Wirusy (budowa, namnażanie, choroby wirusowe) i bakterie (budowa, czynności życiowe, znaczenie w przyrodzie i dla człowieka)',
+      'Protisty (pantofelek, euglena, morszczyn) i grzyby (budowa plechy, porosty jako organizmy wskaźnikowe)',
+      'Tkanki roślinne (twórcze i stałe: okrywająca, miękiszowa, przewodząca, wzmacniająca) oraz organy roślin',
+      'Przegląd królestwa roślin: mszaki, paprotniki (paprocie, skrzypy, widłaki), nagonasienne i okrytonasienne (budowa kwiatu i owocu)'
+    ],
+    'Geografia': [
+      'Mapa i plan: skala liczbowa, mianowana i podziałka liniowa, obliczenia w skali oraz czytanie legendy',
+      'Ukształtowanie powierzchni na mapie: wysokość bezwzględna i względna, poziomice (izohipsy) i profil terenu',
+      'Położenie Polski w Europie, podział administracyjny (16 województw i ich stolice) oraz sąsiedzi Polski',
+      'Ukształtowanie powierzchni Polski – pasowość rzeźby terenu od Bałtyku po Tatry',
+      'Krajobraz wybrzeża Morza Bałtyckiego (Słowiński Park Narodowy, wydmy, klify, wybrzeże mierzejowe)',
+      'Krajobraz pojezierzy (Pojezierze Mazurskie, rzeźba polodowcowa, jeziora rynnowe i morenowe)',
+      'Krajobraz nizin środkowopolskich (Nizina Mazowiecka, wielkie miasta, Puszcza Białowieska)',
+      'Krajobraz wyżyn polskich (Wyżyna Krakowsko-Częstochowska – zjawiska krasowe, Wyżyna Lubelska, Góry Świętokrzyskie)',
+      'Krajobraz gór wysokich (Tatry – piętra roślinności, turnie, doliny U-kształtne i V-kształtne, Tatrzański Park Narodowy)'
+    ],
+    'Historia': [
+      'Pierwsze cywilizacje starożytnego Wschodu: Mezopotamia (kodeks Hammurabiego) i starożytny Egipt (piramidy, hieroglify, mumifikacja)',
+      'Starożytny Izrael i Fenicja – religia monoteistyczna, alfabet fenicki i handel morski',
+      'Starożytna Grecja: polis (Ateny i Sparta), demokracja ateńska, bogowie olimpijscy i igrzyska olimpijskie',
+      'Wojny grecko-perskie (Maraton, Termopile, Salamina) oraz imperium Aleksandra Wielkiego i kultura hellenistyczna',
+      'Starożytny Rzym: od monarchii przez republikę do cesarstwa, armia rzymska i podboje',
+      'Osiągnięcia starożytnych Rzymian (prawo rzymskie, akwedukty, drogi, architektura) oraz początki chrześcijaństwa',
+      'Upadek cesarstwa zachodniorzymskiego (476 r.), cesarstwo bizantyjskie oraz narodziny i ekspansja islamu',
+      'Europa wczesnego średniowiecza: państwo Franków, Karol Wielki i cesarstwo niemieckie',
+      'Społeczeństwo średniowieczne: system feudalny, rycerstwo, etos rycerski, zakony i kultura średniowiecza',
+      'Polska pierwszych Piastów (Mieszko I, Bolesław Chrobry, Kazimierz Odnowiciel, Bolesław Krzywousty) oraz rozbicie dzielnicowe i zjednoczenie państwa'
+    ],
+    'Język Angielski': [
+      'Czas Past Simple – czasowniki regularne i nieregularne, operator „did”, przeczenia i pytania',
+      'Czas Past Continuous – budowa i zastosowanie (czynności w tle w przeszłości)',
+      'Połączenie Past Simple i Past Continuous ze spójnikami „when” oraz „while”',
+      'Wyrażanie przyszłości: konstrukcja „be going to” (plany i intencje) vs „will” (spontaniczne decyzje i przewidywania)',
+      'Czas Present Perfect – wprowadzenie (have/has + Past Participle), doświadczenia życiowe z „ever” i „never”',
+      'Rzeczowniki policzalne i niepoliczalne oraz określniki ilości (a lot of, much, many, a few, a little)',
+      'Czasowniki modalne: should / shouldn\'t (rady), have to / don\'t have to (konieczność i brak przymusu)',
+      'Zaimki dzierżawcze (mine, yours, his, hers, ours, theirs) oraz słowotwórstwo'
+    ],
+    'Informatyka': [
+      'Arkusz kalkulacyjny (Excel / Calc) – budowa tabeli, adresowanie komórek i formatowanie danych',
+      'Formuły i podstawowe funkcje w arkuszu kalkulacyjnym (SUMA, ŚREDNIA, MIN, MAX) oraz tworzenie wykresów',
+      'Zaawansowane formatowanie dokumentów tekstowych (style, spis treści, nagłówek i stopka)',
+      'Tworzenie prezentacji multimedialnych: zasady kompozycji slajdów, animacje i przejścia',
+      'Algorytmy z warunkami i iteracją – schematy blokowe i rozwiązywanie problemów logicznych',
+      'Programowanie w Scratchu: listy, klonowanie duszków i tworzenie własnych gier edukacyjnych',
+      'Bezpieczeństwo w Internecie, cyberprzemoc, ochrona prywatności i higiena cyfrowa'
+    ]
+  },
+  6: {
+    'Język Polski': [
+      'Epika: rodzaje narracji (pierwszoosobowa i trzecioosobowa), narrator wszechwiedzący i uczestnik zdarzeń',
+      'Liryka bezpośrednia i pośrednia, podmiot liryczny, apostrofa, anafora, oksymoron i przerzutnia',
+      'Dramat jako rodzaj literacki: tekst główny i poboczny (didaskalia), akt, scena, dialog i monolog',
+      'Słowotwórstwo: wyraz podstawowy i pochodny, podstawa słowotwórcza, formant (przedrostek, przyrostek, wrostek) i rodzina wyrazów',
+      'Fonetyka: głoska a litera, samogłoski ustne i nosowe, spółgłoski dźwięczne i bezdźwięczne, upodobnienia wewnątrzwyrazowe',
+      'Odmiana i pisownia imiesłowów przymiotnikowych (czynny i bierny) oraz przysłówkowych (współczesny i uprzedni)',
+      'Zdanie złożone podrzędnie (podmiotowe, orzecznikowe, przydawkowe, dopełnieniowe, okolicznikowe) i wykresy zdań',
+      'Mowa zależna i niezależna – zasady przekształcania wypowiedzi i interpunkcja',
+      'Kompozycja rozprawki – teza lub hipoteza, argumenty z literatury, przykłady i podsumowanie',
+      'Charakterystyka postaci literackiej, recenzja książki lub filmu oraz przemówienie'
+    ],
+    'Matematyka': [
+      'Działania na ułamkach zwykłych i dziesiętnych – zadania łączone i zamiana ułamków okresowych',
+      'Liczby wymierne dodatnie i ujemne: dodawanie, odejmowanie, mnożenie, dzielenie i potęgowanie liczb wymiernych',
+      'Procenty: zamiana procentów na ułamki i odwrotnie, obliczanie procentu danej liczby',
+      'Obliczanie liczby na podstawie jej procentu oraz obliczanie, jakim procentem jednej liczby jest druga liczba',
+      'Zastosowania procentów w praktyce: podwyżki, obniżki, VAT, lokaty bankowe i odsetki',
+      'Wyrażenia algebraiczne: zapisywanie, odczytywanie, obliczanie wartości liczbowych i redukcja wyrazów podobnych',
+      'Równania pierwszego stopnia z jedną niewiadomą – rozwiązywanie metodą równań równoważnych',
+      'Zadania tekstowe rozwiązywane za pomocą równań (zadania wiekowe, o mieszaninach, o prędkości i geometrii)',
+      'Figury na płaszczyźnie: własności kątów w wielokątach, symetria osiowa i środkowa',
+      'Pole trójkąta, równoległoboku, rombu i trapezu oraz jednostki pola (ar, hektar)',
+      'Graniastosłupy proste: budowa, siatki, pole powierzchni całkowitej i objętość (jednostki objętości: litry i metry sześcienne)'
+    ],
+    'Biologia': [
+      'Królestwo zwierząt: bezkręgowce a kręgowce, symetria ciała i środowiska życia',
+      'Parzydełkowce (stułbia, chełbia) i płazińce (wypławek, tasiemiec) – budowa i pasożytnictwo',
+      'Nicienie (glista ludzka, owsik, włosień) i pierścienice (dżdżownica, pijawka) – znaczenie w przyrodzie',
+      'Mięczaki (ślimaki, małże, głowonogi) – budowa ciała i przystosowania do życia w wodzie i na lądzie',
+      'Stawonogi: skorupiaki, pajęczaki i owady – budowa, linienie, przeobrażenie zupełne i niezupełne',
+      'Ryby: przystosowania do życia w wodzie, linia naboczna, pęcherz pławny i przegląd ryb Polski',
+      'Płazy: przystosowania do środowiska wodno-lądowego, przeobrażenie i ochrona płazów',
+      'Gady: pierwsze prawdziwe lądowce, budowa skóry, jaja owodniowe i gady Polski',
+      'Ptaki: przystosowania do lotu (pióra, kości pneumatyczne, worki powietrzne), stałocieplność i wędrówki',
+      'Ssaki: cechy charakterystyczne (włosy, gruczoły mleczne, łożysko), różnorodność ssaków i ochrona gatunkowa'
+    ],
+    'Geografia': [
+      'Kształt i rozmiary Ziemi, siatka geograficzna i kartograficzna oraz wyznaczanie współrzędnych geograficznych (szerokość i długość)',
+      'Ruch obrotowy Ziemi (następstwo dnia i nocy, pozorna wędrówka Słońca, strefy czasowe i czas słoneczny vs urzędowy)',
+      'Ruch obiegowy Ziemi (oświetlenie Ziemi w dniach przesileń i równonocy, strefy oświetlenia Ziemi)',
+      'Położenie i ukształtowanie powierzchni Europy (granice kontynentu, linie brzegowe, półwyspy, wyspy, niziny i góry)',
+      'Klimat i wody Europy (czynniki kształtujące klimat, strefy klimatyczne i roślinne, główne rzeki)',
+      'Zróżnicowanie ludnościowe i kulturowe Europy (migracje, starzenie się społeczeństw, języki i religie)',
+      'Gospodarka Europy: rolnictwo Danii i Węgier, przemysł Francji i Niemiec oraz energetyka',
+      'Turystyka w Europie Południowej (walory przyrodnicze i kulturowe basenu Morza Śródziemnego)',
+      'Sąsiedzi Polski – środowisko przyrodnicze i gospodarka Niemiec, Czech, Słowacji, Ukrainy, Białorusi, Litwy i Rosji',
+      'Unia Europejska – geneza, instytucje, strefa Schengen, strefa euro oraz korzyści i wyzwania członkostwa Polski'
+    ],
+    'Historia': [
+      'Wielkie odkrycia geograficzne: Krzysztof Kolumb, Vasco da Gama, Ferdynand Magellan i skutki podbojów dla Europy i Ameryki',
+      'Odrodzenie (renesans) i humanizm w Europie: Leonardo da Vinci, Michał Anioł, Erazm z Rotterdamu i druk Gutenberga',
+      'Reformacja i kontrreformacja: Marcin Luter, Jan Kalwin, anglikanizm, sobór trydencki i wojny religijne',
+      '„Złoty wiek” w Polsce: demokracja szlachecka, przywileje szlacheckie, konstytucja Nihil novi (1505 r.) i folwark pańszczyźniany',
+      'Rzeczpospolita Obojga Narodów: unia lubelska (1569 r.), konfederacja warszawska (1573 r.) i pierwsze wolne elekcje',
+      'Wojny Rzeczypospolitej w XVII wieku: wojny ze Szwecją („potop szwedzki”), z Rosją i z Turcją (Chocim, Wiedeń 1683 r.)',
+      'Powstanie Chmielnickiego na Ukrainie i kryzys Rzeczypospolitej w czasach saskich (liberum veto, anarchia)',
+      'Absolutyzm we Francji (Ludwik XIV), parlamentaryzm w Anglii oraz oświecenie w Europie (Monteskiusz, Wolter, Rousseau)',
+      'Powstanie Stanów Zjednoczonych: wojna o niepodległość USA, Deklaracja Niepodległości (1776 r.) i Konstytucja USA',
+      'Próby reform i upadek Rzeczypospolitej: Sejm Wielki, Konstytucja 3 maja (1791 r.), wojna w obronie konstytucji, powstanie kościuszkowskie (1794 r.) i trzy rozbiory Polski'
+    ],
+    'Język Angielski': [
+      'Czas Present Perfect (just, already, yet, for, since) oraz szczegółowe porównanie z czasem Past Simple',
+      'Okresy warunkowe: Zerowy (Zero Conditional) i Pierwszy (First Conditional)',
+      'Strona bierna (Passive Voice) w czasach Present Simple i Past Simple',
+      'Czasowniki modalne wyrażające powinność, zakaz i brak konieczności (must, have to, should, shouldn\'t, needn\'t)',
+      'Zaimki względne (who, which, where, whose, that) w zdaniach przydawkowych (Relative Clauses)',
+      'Konstrukcje czasownikowe (Verb patterns: gerund -ing vs infinitive to + verb)',
+      'Stopniowanie przymiotników i przysłówków oraz konstrukcje porównawcze (as... as, too, enough)',
+      'Pisanie e-maila formalnego i nieformalnego, zaproszenia oraz krótkiego wpisu na bloga'
+    ],
+    'Informatyka': [
+      'Zaawansowany arkusz kalkulacyjny: adresowanie względne i bezwzględne ($A$1), funkcja JEŻELI oraz formatowanie warunkowe',
+      'Grafika komputerowa – obróbka zdjęć w programie GIMP (warstwy, maski, filtry i retusz)',
+      'Wprowadzenie do programowania tekstowego w języku Python: zmienne, typy danych, input() i print()',
+      'Instrukcje warunkowe (if, elif, else) oraz operatory logiczne w języku Python',
+      'Pętle w języku Python (for, while) i rysowanie figur za pomocą modułu Turtle',
+      'Sieci komputerowe, adres IP, DNS, chmura obliczeniowa i praca zespołowa online',
+      'Bezpieczeństwo danych, kryptografia podstawowa (szyfr Cezara) i higiena pracy przy komputerze'
+    ]
+  },
+  7: {
+    'Język Polski': [
+      'Literatura polskiego oświecenia: Ignacy Krasicki (bajki i satyry) – dydaktyzm, ironia i alegoria',
+      'Romantyzm w literaturze polskiej: Adam Mickiewicz („Dziady cz. II”, „Świtezianka”, „Reduta Ordona”, „Śmierć Pułkownika”)',
+      'Dramat romantyczny i ballada: Juliusz Słowacki („Balladyna”) – wina i kara, świat fantastyczny i realny',
+      'Aleksander Fredro („Zemsta”) – komizm postaci, sytuacji i języka, budowa dramatu',
+      'Pozytywizm polski: Henryk Sienkiewicz („Latarnik”, „Quo vadis” / „Krzyżacy”) i Bolesław Prus – praca u podstaw i praca organiczna',
+      'Słowotwórstwo zaawansowane: wyrazy podzielne i niepodzielne słowotwórczo, neologizmy, wyrazy złożone (złożenia, zrosty, zestawienia)',
+      'Składnia zdania wielokrotnie złożonego – analiza logiczna i rysowanie wykresów zdań złożonych',
+      'Imiesłowowy równoważnik zdania – zasady przekształcania i interpunkcja (przecinki przy imiesłowach)',
+      'Style funkcjonalne polszczyzny (potoczny, urzędowy, naukowy, publicystyczny, artystyczny) oraz środki retoryczne',
+      'Rozprawka problemowa z odwołaniem do dwóch tekstów kultury, przemówienie retoryczne i artykuł prasowy'
+    ],
+    'Matematyka': [
+      'Liczby wymierne i niewymierne, rozwinięcia dziesiętne skończone i nieskończone, przybliżenia i błąd przybliżenia',
+      'Procenty i punkty procentowe – obliczenia podatkowe, lokaty, stężenia procentowe i zadania egzaminacyjne',
+      'Potęgi o wykładniku naturalnym – iloczyn i iloraz potęg o tej samej podstawie oraz o tym samym wykładniku, potęga potęgi',
+      'Notacja wykładnicza – zapisywanie bardzo dużych i bardzo małych liczb oraz działania w notacji wykładniczej',
+      'Pierwiastki kwadratowe i sześcienne – własności pierwiastków, wyłączanie czynnika przed znak pierwiastka i włączanie pod pierwiastek',
+      'Wyrażenia algebraiczne: mnożenie jednomianów i sum algebraicznych, wyłączanie wspólnego czynnika przed nawias',
+      'Równania pierwszego stopnia z jedną niewiadomą, równania tożsamościowe i sprzeczne oraz przekształcanie wzorów',
+      'Proporcje i wielkości wprost proporcjonalne – rozwiązywanie zadań z wykorzystaniem proporcji',
+      'Twierdzenie Pitagorasa – obliczanie długości boków w trójkącie prostokątnym i jego zastosowania w płaskich figurach',
+      'Układ współrzędnych na płaszczyźnie: odczytywanie współrzędnych, długość odcinka, środek odcinka i pola wielokątów w układzie',
+      'Graniastosłupy proste i prawidłowe – przekątne graniastosłupa, pole powierzchni bocznej i całkowitej oraz objętość'
+    ],
+    'Fizyka': [
+      'Pierwsze spotkanie z fizyką: wielkości fizyczne, układ jednostek SI, przedrostki (mili, centy, kilo, mega) i niepewność pomiarowa',
+      'Właściwości materii i stany skupienia: budowa cząsteczkowa ciał, dyfuzja, napięcie powierzchniowe i gęstość substancji (d = m/V)',
+      'Kinematyka: względność ruchu, tor, droga, przemieszczenie, ruch jednostajny prostoliniowy i wykresy s(t) oraz v(t)',
+      'Ruch zmienny prostoliniowy: prędkość średnia, przyspieszenie (a = Δv/Δt), ruch jednostajnie przyspieszony i swobodne spadanie',
+      'Dynamika – siły w przyrodzie: wektor siły, siła wypadkowa, siła ciężkości (Fg = m·g), tarcie i siła sprężystości',
+      'Trzy zasady dynamiki Newtona (zasada bezwładności, F = m·a, zasada akcji i reakcji) w praktyce',
+      'Hydrostatyka i aerostatyka: ciśnienie (p = F/S), ciśnienie atmosferyczne, prawo Pascala i ciśnienie hydrostatyczne (p = d·g·h)',
+      'Prawo Archimedesa i warunki pływania ciał (tonięcie, pływanie wewnątrz cieczy, wynurzanie)',
+      'Praca, moc i energia mechaniczna: praca mechaniczna (W = F·s), moc (P = W/t), energia potencjalna grawitacji i kinetyczna oraz zasada zachowania energii',
+      'Termodynamika: temperatura (skale Celsjusza i Kelwina), ciepło właściwe (Q = m·c·ΔT), bilans cieplny i przemiany fazowe (topnienie, parowanie, skraplanie)'
+    ],
+    'Chemia': [
+      'Substancje i ich właściwości: właściwości fizyczne i chemiczne, mieszaniny jednorodne i niejednorodne oraz metody ich rozdzielania',
+      'Pierwiastki i związki chemiczne, zjawisko fizyczne a reakcja chemiczna (egzoenergetyczna i endoenergetyczna)',
+      'Budowa atomu: jądro atomowe (protony, neutrony), powłoki elektronowe, elektrony walencyjne, liczba atomowa Z i masowa A oraz izotopy',
+      'Układ okresowy pierwiastków chemicznych: grupy i okresy, metale i niemetale oraz odczytywanie właściwości z układu',
+      'Wiązania chemiczne: wiązanie jonowe, kowalencyjne niespolaryzowane i spolaryzowane, wartościowość i wzory sumaryczne oraz strukturalne',
+      'Prawa chemiczne: prawo zachowania masy, prawo stałości składu związku chemicznego i obliczenia stechiometryczne',
+      'Powietrze i inne gazy: skład powietrza, tlen, azot, gazy szlachetne, tlenek węgla(IV) oraz zjawisko cieplarniane i smog',
+      'Wodór i tlenki: właściwości wodoru, otrzymywanie i właściwości tlenków metali i niemetali oraz korozja',
+      'Woda i roztwory wodne: budowa cząsteczki wody, rozpuszczalność substancji i krzywe rozpuszczalności',
+      'Stężenie procentowe roztworu (Cp = ms/mr · 100%) – rozcieńczanie, zatężanie i mieszanie roztworów'
+    ],
+    'Biologia': [
+      'Hierarchiczna budowa organizmu człowieka: komórka, tkanki (nabłonkowa, łączna, mięśniowa, nerwowa), narządy i układy',
+      'Układ ruchu: budowa kości, szkielet osiowy i kończyn, połączenia kości, budowa i praca mięśni oraz wady postawy',
+      'Układ pokarmowy i odżywianie: składniki pokarmowe, witaminy, budowa przewodu pokarmowego i trawienie enzymatyczne',
+      'Układ krwionośny: składniki krwi, grupy krwi, budowa i praca serca, naczynia krwionośne (krwiobieg mały i duży)',
+      'Układ limfatyczny i odporność organizmu: odporność swoista i nieswoista, szczepionki, surowica i alergie',
+      'Układ oddechowy: budowa dróg oddechowych i płuc, mechanizm wentylacji oraz wymiana gazowa w pęcherzykach i tkankach',
+      'Układ wydalniczy: budowa nerki i nefronu, powstawanie moczu pierwotnego i ostatecznego oraz choroby układu',
+      'Układ nerwowy: ośrodkowy i obwodowy układ nerwowy, budowa mózgowia, łuk odruchowy (odruchy bezwarunkowe i warunkowe)',
+      'Narządy zmysłów: budowa i higiena oka (wady wzroku) oraz ucha (zmysł słuchu i równowagi)',
+      'Układ dokrewny (hormonalny) i układ rozrodczy: gruczoły dokrewne, hormony, cykl miesiączkowy, zapłodnienie i rozwój zarodkowy'
+    ],
+    'Geografia': [
+      'Położenie geograficzne i geopolityczne Polski, granice, obszar i podział fizycznogeograficzny',
+      'Przeszłość geologiczna Polski (ery, ruchy górotwórcze) oraz surowce mineralne i ich rozmieszczenie',
+      'Zlodowacenia na obszarze Polski i formy rzeźby polodowcowej (moreny, sandry, pradoliny, jeziora rynnowe)',
+      'Klimat i wody Polski: czynniki klimatotwórcze, masy powietrza, dorzecze Wisły i Odry oraz Morze Bałtyckie',
+      'Gleby i roślinność Polski: typy gleb (czarnoziemy, bielice, mady, rędziny) oraz obszary chronione',
+      'Ludność Polski: rozmieszczenie, przyrost naturalny, saldo migracji, piramida wieku i płci oraz mniejszości narodowe',
+      'Urbanizacja w Polsce: wielkie aglomeracje, procesy suburbanizacji i problemy dużych miast',
+      'Rolnictwo Polski: warunki przyrodnicze i pozaprzyrodnicze, główne uprawy i chów zwierząt gospodarskich',
+      'Przemysł i energetyka Polski: restrukturyzacja przemysłu, OZE oraz struktura produkcji energii elektrycznej',
+      'Usługi, transport i handel zagraniczny Polski – rola transportu drogowego, kolejowego i morskiego oraz atrakcyjność turystyczna'
+    ],
+    'Historia': [
+      'Europa po kongresie wiedeńskim (1815 r.): Święte Przymierze, koncert mocarstw i rewolucja przemysłowa',
+      'Ziemie polskie po kongresie wiedeńskim: Królestwo Polskie, Wielkie Księstwo Poznańskie, Wolne Miasto Kraków',
+      'Powstanie listopadowe (1830–1831) – przyczyny, przebieg, Wielka Emigracja i represje zaborców',
+      'Wiosna Ludów w Europie i na ziemiach polskich (1848 r.) – przebieg i skutki społeczne',
+      'Powstanie styczniowe (1863–1864) – wojna partyzancka, uwłaszczenie chłopów i represje po upadku powstania',
+      'Zjednoczenie Włoch i Niemiec, wojna secesyjna w USA oraz kolonializm europejski w XIX wieku',
+      'Polacy pod zaborami w drugiej połowie XIX wieku: rusyfikacja, germanizacja (Kulturkampf) i autonomia galicyjska',
+      'Narodziny nowoczesnych ruchów politycznych na ziemiach polskich (socjaliści, narodowcy, ludowcy) i rewolucja 1905 roku',
+      'I wojna światowa (1914–1918): przyczyny, front zachodni i wschodni, nowe bronie i rewolucje w Rosji',
+      'Sprawa polska podczas I wojny światowej (Józef Piłsudski, Roman Dmowski) i odzyskanie niepodległości 11 listopada 1918 r.'
+    ],
+    'Język Angielski': [
+      'Czasy przeszłe w praktyce: Past Simple, Past Continuous oraz konstrukcja „used to”',
+      'Czas Present Perfect Simple i Present Perfect Continuous – różnice i zastosowania',
+      'Czas Past Perfect (had + Past Participle) – czynność zaprzeszła',
+      'Cztery sposoby wyrażania przyszłości (will, be going to, Present Continuous, Present Simple)',
+      'Strona bierna (Passive Voice) we wszystkich podstawowych czasach oraz konstrukcja „have something done”',
+      'Okresy warunkowe: Zero, First i Second Conditional (gdybanie o teraźniejszości i przyszłości)',
+      'Mowa zależna (Reported Speech) – zdania twierdzące, pytania i rozkazy oraz następstwo czasów',
+      'Zadania egzaminacyjne: reagowanie językowe, transformacje ze słowem kluczem i e-mail na 100–150 słów'
+    ],
+    'Informatyka': [
+      'Programowanie w Pythonie: listy, krotki, słowniki i operacje na napisach (stringach)',
+      'Funkcje własne w Pythonie (def, return, parametry) i dekompozycja złożonych problemów',
+      'Algorytmy wyszukiwania (liniowe i binarne) oraz algorytmy sortowania (bąbelkowe i przez wybieranie)',
+      'Zaawansowany arkusz kalkulacyjny: funkcje WYSZUKAJ.PIONOWO, LICZ.JEŻELI, SUMA.JEŻELI i tabele przestawne',
+      'Tworzenie stron internetowych: podstawy HTML5 (znaczniki strukturalne, listy, tabele, formularze)',
+      'Stylizacja stron w CSS3: selektory, model pudełkowy (Box Model), Flexbox i podstawy responsywności',
+      'Bazy danych: tabele, rekordy, pola, klucz główny i relacje między tabelami'
+    ]
+  },
+  8: {
+    'Język Polski': [
+      'Epopeja narodowa: Adam Mickiewicz „Pan Tadeusz” – obyczaje szlacheckie, Soplicowo, spór o zamek i przemiana Jacka Soplicy',
+      'Literatura II wojny światowej i okupacji: Aleksander Kamiński „Kamienie na szaniec” – bohaterstwo, braterstwo i akcje Małego Sabotażu',
+      'Powstanie warszawskie w literaturze: Miron Białoszewski „Pamiętnik z powstania warszawskiego” oraz poezja Krzysztofa Kamila Baczyńskiego',
+      'Literatura XX wieku i parabole: Antoine de Saint-Exupéry „Mały Książę” oraz George Orwell „Folwark zwierzęcy”',
+      'Poezja współczesna (Wisława Szymborska, Zbigniew Herbert, Czesław Miłosz, Tadeusz Różewicz) – ironia, filozofia i sens istnienia',
+      'Gramatyka do egzaminu ósmoklasisty: powtórzenie fleksji, składni, słowotwórstwa i fonetyki w zadaniach CKE',
+      'Związki frazeologiczne, przysłowia, homonimy, synonimy, antonimy i błędy językowe (frazeologiczne, składniowe, leksykalne)',
+      'Rozprawka egzaminacyjna (CKE) – budowa wstępu, argumentacja literacka (lektura obowiązkowa + inna lektura) i zakończenie',
+      'Opowiadanie twórcze egzaminacyjne (CKE) – wplatanie elementów charakterystyki, opisu przeżyć wewnętrznych, retrospekcji i dialogu',
+      'Krótkie formy użytkowe na egzaminie: zaproszenie i ogłoszenie (wszystkie obowiązkowe elementy za 3/3 punkty CKE)'
+    ],
+    'Matematyka': [
+      'Liczby i działania: potęgi, pierwiastki, notacja wykładnicza, podzielność i reszty z dzielenia (arkusze CKE)',
+      'Procenty w zadaniach egzaminacyjnych: wielokrotne podwyżki i obniżki, stężenia i budżet',
+      'Wyrażenia algebraiczne i wzory skróconego mnożenia w praktyce (upraszczanie wyrażeń i dowodzenie podzielności)',
+      'Równania i nierówności pierwszego stopnia z jedną niewiadomą oraz układy zadań tekstowych CKE',
+      'Geometria płaska: przystawanie trójkątów (cechy bbb, bkb, kbk), trójkąty szczególne (30°-60°-90° oraz 45°-45°-90°)',
+      'Twierdzenie Pitagorasa w trójkątach, czworokątach i układzie współrzędnych (zadania otwarte CKE)',
+      'Koło i okrąg: liczba π, długość okręgu, pole koła, kąt środkowy i wpisany oraz wzajemne położenie prostej i okręgu',
+      'Symetria osiowa i symetria środkowa – konstrukcje i własności figur osiowosymetrycznych oraz środkowosymetrycznych',
+      'Ostrosłupy: budowa, siatki, pole powierzchni całkowitej, objętość oraz trójkąty prostokątne wewnątrz ostrosłupa',
+      'Bryły obrotowe (walec, stożek, kula) i przekroje graniastosłupów oraz ostrosłupów',
+      'Statystyka opisowa (średnia arytmetyczna, mediana, dominanta, odczytywanie wykresów) i kombinatoryka oraz rachunek prawdopodobieństwa'
+    ],
+    'Fizyka': [
+      'Elektrostatyka: elektryzowanie ciał (przez tarcie, dotyk, indukcję), prawo Coulomba, przewodniki i izolatory',
+      'Prąd elektryczny: natężenie prądu (I = q/t), napięcie elektryczne (U = W/q) oraz prawo Ohma (R = U/I)',
+      'Obwody elektryczne: połączenie szeregowe i równoległe odbiorników, mierniki (amperomierz i woltomierz) oraz bezpieczniki',
+      'Praca i moc prądu elektrycznego (W = U·I·t, P = U·I), kilowatogodzina (kWh) i koszt zużytej energii',
+      'Magnetyzm: bieguny magnetyczne, pole magnetyczne Ziemi, elektromagnes i zasada działania silnika elektrycznego',
+      'Ruch drgający (wahadło matematyczne, sprężyna): amplituda, okres T, częstotliwość f (f = 1/T) i wykres x(t)',
+      'Fale mechaniczne i dźwięk: długość fali (λ = v·T), fale poprzeczne i podłużne, wysokość i głośność dźwięku, ultradźwięki i infradźwięki',
+      'Optyka geometryczna – prawo odbicia światła, zwierciadła płaskie i sferyczne (wklęsłe i wypukłe) – konstrukcja obrazów',
+      'Załamanie światła, rozszczepienie światła białego (tęcza) oraz soczewki skupiające i rozpraszające (zdolność skupiająca Z = 1/f)',
+      'Konstrukcja obrazów w soczewkach oraz optyka oka ludzkiego (krótkowzroczność, dalekowzroczność i dobór okularów)'
+    ],
+    'Chemia': [
+      'Wodorotlenki: budowa, dysocjacja elektrolityczna zasad, otrzymywanie i właściwości NaOH, KOH oraz Ca(OH)2',
+      'Kwasy beztlenowe i tlenowe: budowa, dysocjacja elektrolityczna kwasów, skala pH i wskaźniki kwasowo-zasadowe',
+      'Sole: budowa, nazewnictwo, rozpuszczalność w wodzie (tabela rozpuszczalności) i dysocjacja jonowa soli',
+      'Otrzymywanie soli (8 metod: metal + kwas, tlenek metalu + kwas, wodorotlenek + kwas, sól + sól itd.) i równania jonowe skrócone',
+      'Węglowodory nasycone – alkany (metan, etan, propan, butan): szereg homologiczny, izomeria i spalanie całkowite oraz niecałkowite',
+      'Węglowodory nienasycone – alkeny (eten) i alkiny (etyn): wiązania wielokrotne, reakcje przyłączania i polimeryzacja',
+      'Pochodne węglowodorów – alkohole (metanol, etanol): grupa funkcyjna -OH, fermentacja alkoholowa, właściwości i wpływ na organizm',
+      'Kwasy karboksylowe (kwas mrówkowy i kwas octowy): grupa funkcyjna -COOH, odczyn, dysocjacja i reakcje z metalami i zasadami',
+      'Estry (reakcja estryfikacji, budowa, zapachy) i tłuszcze (budowa, tłuszcze roślinne i zwierzęce, zmydlanie – mydła)',
+      'Białka i cukry (węglowodany): aminokwasy, wiązanie peptydowe, denaturacja białek, glukoza, sacharoza, skrobia i celuloza'
+    ],
+    'Biologia': [
+      'Budowa i rola kwasów nukleinowych: DNA i RNA, komplementarność zasad azotowych (A-T, C-G), replikacja DNA i kod genetyczny',
+      'Podziały komórkowe: chromosomy, kariotyp człowieka, mitoza (wzrost i regeneracja) oraz mejoza (powstawanie gamet i rekombinacja)',
+      'Podstawowe prawa dziedziczenia: I i II prawo Mendla, allel dominujący i recesywny, homozygota i heterozygota oraz krzyżówki genetyczne',
+      'Dziedziczenie płci u człowieka, cechy sprzężone z płcią (daltonizm, hemofilia) oraz dziedziczenie grup krwi układu AB0 i czynnika Rh',
+      'Zmienność organizmów i mutacje genetyczne: czynniki mutagenne, choroby jednogenowe (fenyloketonuria, mukowiscydoza) i aberracje chromosomowe (zespół Downa)',
+      'Biotechnologia tradycyjna i nowoczesna: inżynieria genetyczna, organizmy modyfikowane genetycznie (GMO), klonowanie oraz komórki macierzyste',
+      'Ewolucja organizmów: dowody ewolucji (bezpośrednie i pośrednie), teoria doboru naturalnego Karola Darwina i pochodzenie człowieka',
+      'Ekologia – organizm a środowisko: nisza ekologiczna, tolerancja ekologiczna, populacja i jej cechy (liczebność, zagęszczenie, struktura)',
+      'Zależności między organizmami (konkurencja, drapieżnictwo, pasożytnictwo, mutualizm, komensalizm) oraz łańcuchy i sieci pokarmowe',
+      'Krążenie materii i przepływ energii w ekosystemie oraz różnorodność biologiczna i formy ochrony przyrody w Polsce'
+    ],
+    'Geografia': [
+      'Azja: środowisko przyrodnicze (Himalaje, wyżyny, klimat monsunowy), ludność oraz gospodarka Japonii, Chin i Indii',
+      'Afryka: położenie, strefy klimatyczno-roślinne, pustynnienie Sahelu, rolnictwo i problemy społeczno-gospodarcze (Etiopia, Kenia)',
+      'Ameryka Północna i Południowa: ukształtowanie powierzchni (Kordyliery, Andy, Amazonia), klimat, ludność i gospodarka USA oraz Brazylii',
+      'Australia i Oceania: warunki naturalne, endemity, Wielka Rafa Koralowa i gospodarka Australii',
+      'Obszary okołobiegunowe (Arktyka i Antarktyda): badania naukowe (polska stacja im. H. Arctowskiego) i skutki zmian klimatu',
+      'Globalne problemy współczesnego świata: zmiany klimatyczne, deforestacja, niedobór wody słodkiej i zrównoważony rozwój',
+      'Geografia regionu – województwo i „mała ojczyzna”: środowisko przyrodnicze, gospodarka i dziedzictwo kulturowe regionu',
+      'Relacje człowiek – przyroda w skali lokalnej i globalnej: klęski żywiołowe i zapobieganie degradacji środowiska',
+      'Wielka powtórka z geografii fizycznej (współrzędne, strefy czasowe, ruchy Ziemi, rzeźba terenu)',
+      'Wielka powtórka z geografii społeczno-ekonomicznej Polski i świata'
+    ],
+    'Historia': [
+      'Odbudowa niepodległej Polski (1918–1922): kształtowanie się granic (powstanie wielkopolskie, powstania śląskie, wojna polsko-bolszewicka 1920 r.)',
+      'II Rzeczpospolita w latach 1918–1939: konstytucja marcowa, zamach majowy (1926 r.), sanacja, Gdynia i Centralny Okręg Przemysłowy (COP)',
+      'Europa i świat w okresie międzywojennym: narodziny totalitaryzmów – faszyzm we Włoszech, nazizm w Niemczech (Hitler) i stalinizm w ZSRS',
+      'Wybuch II wojny światowej (wrzesień 1939 r.): pakt Ribbentrop-Mołotow, wojna obronna Polski i agresja ZSRS 17 września',
+      'Okupacja niemiecka i sowiecka ziem polskich (1939–1945): terror, zbrodnia katyńska, Holokaust i zagłada Żydów',
+      'Polskie Państwo Podziemne i Armia Krajowa: akcja „Burza”, powstanie warszawskie (1944 r.) oraz Polskie Siły Zbrojne na Zachodzie',
+      'Świat po II wojnie światowej – zimna wojna, żelazna kurtyna, powstanie ONZ, NATO i Układu Warszawskiego',
+      'Polska w latach 1945–1989 (PRL): sowietyzacja, stalinizm, kryzysy społeczne (1956, 1968, 1970, 1976), wybór Karola Wojtyły na papieża',
+      'Narodziny „Solidarności” (1980 r.), stan wojenny (13 grudnia 1981 r.), obrady Okrągłego Stołu i wybory 4 czerwca 1989 r.',
+      'Świat i Polska po 1989 roku: rozpad ZSRS, transformacja ustrojowa, wejście Polski do NATO (1999 r.) i Unii Europejskiej (2004 r.)'
+    ],
+    'WOS': [
+      'Człowiek w społeczeństwie: socjalizacja, grupy społeczne, role społeczne, konflikty i sposoby ich rozwiązywania',
+      'Rodzina jako podstawowa grupa społeczna, prawa i obowiązki dziecka oraz prawa człowieka (Konwencja o Prawach Dziecka)',
+      'Naród, ojczyzna, patriotyzm i mniejszości narodowe oraz etniczne w Polsce',
+      'Demokracja i jej zasady: pluralizm, trójpodział władzy (ustawodawcza, wykonawcza, sądownicza) i konstytucja jako najwyższe prawo',
+      'Wybory i organy władzy w Polsce: Sejm, Senat, Prezydent RP, Rada Ministrów (rząd) oraz sądy i trybunały',
+      'Samorząd terytorialny: gmina, powiat, województwo – zadania, budżet obywatelski i aktywność lokalna',
+      'Społeczeństwo obywatelskie: organizacje pozarządowe (NGO), wolontariat, partie polityczne i związki zawodowe',
+      'Środki masowego przekazu (media), wolność słowa, opinia publiczna i rozpoznawanie fake newsów oraz manipulacji',
+      'Sprawy międzynarodowe: Unia Europejska, NATO, ONZ oraz polska polityka zagraniczna'
+    ],
+    'Język Angielski': [
+      'Kompleksowe powtórzenie czasów teraźniejszych i przeszłych (Present Simple/Continuous/Perfect, Past Simple/Continuous/Perfect)',
+      'Kompleksowe powtórzenie konstrukcji wyrażających przyszłość oraz czasowników modalnych',
+      'Okresy warunkowe (0, 1, 2) oraz konstrukcje „I wish / If only”',
+      'Strona bierna (Passive Voice) oraz mowa zależna (Reported Speech) w zadaniach egzaminacyjnych E8',
+      'Przyimki czasu, miejsca i po przymiotnikach oraz czasowniki frazowe (Phrasal Verbs) z listy E8',
+      'Słownictwo egzaminacyjne: człowiek, dom, szkoła, praca, zdrowie, żywienie, podróże, kultura i środowisko',
+      'Funkcje językowe na E8: wyrażanie opinii, proszenie o radę, proponowanie, przepraszanie i reagowanie',
+      'Wypowiedź pisemna na E8: zaproszenie, ogłoszenie, wpis na bloga oraz e-mail prywatny (kryteria oceniania CKE)'
+    ],
+    'Informatyka': [
+      'Algorytmika i programowanie w Pythonie – rozwiązywanie zadań maturalnych i konkursowych na liczbach i tekstach',
+      'Algorytmy geometryczne i symulacyjne w Pythonie oraz debugowanie kodu',
+      'Zaawansowana analiza danych w arkuszu kalkulacyjnym: wykresy złożone, symulacje finansowe i funkcje logiczne',
+      'Tworzenie responsywnej strony WWW (HTML5 + CSS3) – od projektu do publikacji',
+      'Relacyjne bazy danych i podstawy zapytań SQL (SELECT, FROM, WHERE, ORDER BY)',
+      'Bezpieczeństwo w sieci, uwierzytelnianie dwuskładnikowe (2FA), phishing i ochrona danych osobowych (RODO)',
+      'Prawo autorskie, licencje oprogramowania (Freeware, Shareware, Open Source) oraz wykorzystanie AI w nauce'
+    ]
+  }
+};
+
+const RICH_TEMPLATES = {
+  'Budowa i rola kwasów nukleinowych: DNA i RNA, komplementarność zasad azotowych (A-T, C-G), replikacja DNA i kod genetyczny': {
+    theory: [
+      {
+        title: '1. Budowa nukleotydu — podstawowej cegiełki DNA i RNA',
+        content: 'Kwasy nukleinowe (DNA – kwas deoksyrybonukleinowy oraz RNA – kwas rybonukleinowy) to biopolimery zbudowane z połączonych ze sobą jednostek zwanych NUKLEOTYDAMI. Każdy pojedynczy nukleotyd składa się z trzech stałych elementów: reszty kwasu fosforowego(V), cukru pięciowęglowego (pentozy) oraz jednej zasady azotowej. W DNA cukrem jest deoksyryboza, a zasadami azotowymi są Adenina (A), Tymina (T), Cytozyna (C) i Guanina (G). W RNA cukrem jest ryboza, a zamiast Tyminy występuje Uracyl (U).'
+      },
+      {
+        title: '2. Podwójna helisa DNA, reguła komplementarności i replikacja',
+        content: 'Cząsteczka DNA składa się z dwóch antyrównoległych nici skręconych w podwójną helisę (model Watsona i Cricka z 1953 r.). Obie nici łączą się wiązaniami wodorowymi według ścisłej reguły komplementarności: Adenina łączy się zawsze z Tyminą (A = T), a Cytozyna zawsze z Guaniną (C ≡ G). Przed podziałem komórki zachodzi replikacja DNA (półzachowawcza / semikonserwatywna) – helikaza rozplata helisę, a polimeraza DNA dobudowuje nowe nici, tworząc dwie identyczne cząsteczki DNA.'
+      },
+      {
+        title: '3. Rodzaje RNA, cechy kodu genetycznego i biosynteza białka',
+        content: 'W komórce działają trzy jednoniciowe rodzaje RNA: mRNA (informacyjny – przenosi przepis na białko z jądra na rybosomy), tRNA (transportujący – dostarcza aminokwasy zgodnie z antykodonem) oraz rRNA (rybosomowy – buduje rybosomy). Kod genetyczny ma 6 obowiązkowych cech: jest trójkowy (1 aminokwas = 3 nukleotydy = kodon), bezprzecinkowy, niezachodzący, zdegenerowany (wiele kodonów oznacza ten sam aminokwas), jednoznaczny oraz uniwersalny u niemal wszystkich organizmów.'
+      }
+    ],
+    comparison: {
+      headers: ['Cecha porównawcza', 'DNA (kwas deoksyrybonukleinowy)', 'RNA (kwas rybonukleinowy)'],
+      rows: [
+        ['Liczba nici', 'Dwuniciowa podwójna helisa', 'Zazwyczaj jednoniciowa cząsteczka'],
+        ['Cukier (pentoza)', 'Deoksyryboza', 'Ryboza'],
+        ['Zasady azotowe', 'Adenina (A), Tymina (T), Cytozyna (C), Guanina (G)', 'Adenina (A), Uracyl (U), Cytozyna (C), Guanina (G)'],
+        ['Główna funkcja', 'Przechowywanie i przekazywanie informacji genetycznej', 'Udział w syntezie białek (mRNA, tRNA, rRNA)']
+      ]
+    },
+    formulas: [
+      { expr: 'A = T   oraz   C ≡ G', desc: 'Reguła komplementarności zasad azotowych w dwuniciowym DNA' },
+      { expr: '%A = %T   |   %C = %G   |   %A + %T + %C + %G = 100%', desc: 'Reguła Chargaffa do obliczeń procentowych na sprawdzianie' },
+      { expr: 'DNA  --(transkrypcja)-->  mRNA  --(translacja)-->  Białko', desc: 'Etapy odczytywania informacji genetycznej (jądro -> rybosom)' },
+      { expr: 'AUG = kodon START (metionina)   |   UAA, UAG, UGA = kodony STOP', desc: 'Kluczowe kodony rozpoczynające i kończące syntezę łańcucha białka' }
+    ],
+    traps: [
+      { wrong: 'Przepisywanie DNA na mRNA z użyciem Tyminy: 3’-TAC-5’ -> 5’-ATG-3’', right: 'W RNA nie ma Tyminy! Naprzeciwko Adeniny wpisujemy Uracyl: 3’-TAC-5’ -> 5’-AUG-3’' },
+      { wrong: 'Mylenie kodonu (w mRNA) z antykodonem (w tRNA)', right: 'Kodon to trójka nukleotydów w mRNA, a antykodon to komplementarna trójka w tRNA' },
+      { wrong: 'Twierdzenie, że po replikacji jedna cząsteczka DNA ma dwie stare nici, a druga dwie nowe', right: 'Replikacja jest semikonserwatywna: każda z dwóch helis ma 1 nić starą i 1 nową' }
+    ],
+    examples: [
+      {
+        title: 'Zadanie 1: Transkrypcja i komplementarność nici DNA',
+        task: 'Dana jest nić matrycowa DNA o sekwencji: 3’-TAC-GGA-CTT-ATT-5’. Zapisz sekwencję drugiej nici DNA oraz nić mRNA powstałą w wyniku transkrypcji.',
+        steps: [
+          '1. Komplementarna nić DNA (A-T, C-G): 5’-ATG-CCT-GAA-TAA-3’.',
+          '2. Nić mRNA przepisujemy z nici matrycowej DNA zamieniając A->U, T->A, C->G, G->C: 5’-AUG-CCU-GAA-UAA-3’.',
+          '3. Odpowiedź: Komplementarna nić DNA to 5’-ATG-CCT-GAA-TAA-3’, a nić mRNA to 5’-AUG-CCU-GAA-UAA-3’.'
+        ]
+      },
+      {
+        title: 'Zadanie 2: Obliczanie procentowej zawartości zasad w DNA',
+        task: 'W dwuniciowej cząsteczce DNA guanina stanowi 28% wszystkich zasad azotowych. Oblicz zawartość procentową cytozyny, adeniny i tyminy.',
+        steps: [
+          '1. Z reguły komplementarności (C = G) wynika, że cytozyna również stanowi 28%.',
+          '2. Razem para G + C stanowi: 28% + 28% = 56% wszystkich zasad.',
+          '3. Na parę A + T zostaje: 100% - 56% = 44%. Ponieważ A = T, dzielimy przez 2: 44% : 2 = 22%.',
+          '4. Odpowiedź: Cytozyna = 28%, Adenina = 22%, Tymina = 22%.'
+        ]
+      }
+    ],
+    quiz: [
+      { q: 'Która zasada azotowa występuje w RNA zamiast tyminy?', options: ['Uracyl (U)', 'Deoksyryboza', 'Guanina (G)'], answer: 0, exp: 'W cząsteczkach RNA zamiast tyminy występuje uracyl (U), który łączy się z adeniną.' },
+      { q: 'Jeśli w dwuniciowym DNA adenina stanowi 18% zasad, ile procent stanowi cytozyna?', options: ['18%', '32%', '64%'], answer: 1, exp: 'A = 18%, więc T = 18% (razem 36%). Na C + G zostaje 64%, więc C = 32%.' },
+      { q: 'Cecha kodu genetycznego polegająca na tym, że jeden aminokwas może być kodowany przez kilka kodonów, to:', options: ['Uniwersalność', 'Zdegenerowanie', 'Bezprzecinkowość'], answer: 1, exp: '64 kodony kodują 20 aminokwasów, więc większość aminokwasów ma kilka kodonów – kod jest zdegenerowany.' }
+    ]
+  },
+  'Podziały komórkowe: chromosomy, kariotyp człowieka, mitoza (wzrost i regeneracja) oraz mejoza (powstawanie gamet i rekombinacja)': {
+    theory: [
+      {
+        title: '1. Chromatyna, chromosom i kariotyp człowieka',
+        content: 'W jądrze komórkowym pomiędzy podziałami (w interfazie) DNA ma postać luźnych nici nawiniętych na białka histonowe – to chromatyna. Podczas podziału ulega kondensacji w chromosomy złożone z dwóch identycznych chromatyd siostrzanych połączonych centromerem. Komórki ciała człowieka są diploidalne (2n = 46 chromosomów: 22 pary autosomów + para chromosomów płci XX lub XY), natomiast gamety (plemnik i komórka jajowa) są haploidalne (1n = 23 chromosomy).'
+      },
+      {
+        title: '2. Przebieg i znaczenie mitozy (PMAT)',
+        content: 'Mitoza to podział komórki somatycznej (2n), w wyniku którego powstają DWIE identyczne genetycznie komórki potomne (2n). Zachodzi w czterech fazach: Profaza (kondensacja chromosomów, zanik otoczki jądrowej), Metafaza (ustawienie chromosomów w płaszczyźnie równikowej), Anafaza (rozejście się chromatyd siostrzanych do biegunów) oraz Telofaza (odtworzenie jąder komórkowych) zakończona cytokinezą. Mitoza umożliwia wzrost organizmu, regenerację tkanek i rozmnażanie bezpłciowe.'
+      },
+      {
+        title: '3. Mejoza (podział redukcyjny) i zjawisko crossing-over',
+        content: 'Mejoza obejmuje dwa kolejne podziały (I i II) i prowadzi do powstania CZTERECH różnych genetycznie komórek haploidalnych (1n) – gamet u zwierząt lub zarodników u roślin. W profazie I mejozy zachodzi crossing-over (wymiana odcinków chromatyd między chromosomami homologicznymi), co wraz z losową segregacją chromosomów zapewnia zmienność genetyczną potomstwa i stałą liczbę chromosomów w kolejnych pokoleniach.'
+      }
+    ],
+    comparison: {
+      headers: ['Cecha podziału', 'MITOZA', 'MEJOZA (podział redukcyjny)'],
+      rows: [
+        ['Liczba komórek potomnych', '2 komórki potomne', '4 komórki potomne'],
+        ['Liczba chromosomów po podziale', 'Taka sama jak w komórce macierzystej (2n -> 2n)', 'Zredukowana o połowę (2n -> 1n)'],
+        ['Informacja genetyczna', 'Identyczna jak w komórce macierzystej', 'Zmieniona (dzięki crossing-over i losowej segregacji)'],
+        ['Rola w organizmie', 'Wzrost, regeneracja, gojenie ran', 'Powstawanie gamet (plemników i komórek jajowych)']
+      ]
+    },
+    formulas: [
+      { expr: 'Mitoza: 1 komórka (2n)  --->  2 identyczne komórki (2n)', desc: 'Podział zapewniający ciągłość genetyczną komórek ciała' },
+      { expr: 'Mejoza: 1 komórka (2n)  --->  4 różne komórki (1n)', desc: 'Podział redukcyjny prowadzący do powstania gamet' },
+      { expr: 'Kariotyp człowieka: 2n = 46 (44 + XX lub 44 + XY)   |   1n = 23', desc: 'Liczba chromosomów w komórkach somatycznych i rozrodczych' }
+    ],
+    traps: [
+      { wrong: 'Twierdzenie, że przed mejozą DNA nie ulega replikacji', right: 'Przed mejozą (w interfazie) DNA RÓWNIEŻ ulega replikacji, dlatego z 1 komórki powstają 4 gamety 1n' },
+      { wrong: 'Przypisywanie crossing-over do mitozy', right: 'Crossing-over zachodzi WYŁĄCZNIE w profazie I mejozy' },
+      { wrong: 'Mylenie chromatyd siostrzanych z chromosomami homologicznymi', right: 'Chromosomy homologiczne to para chromosomów (jeden od matki, drugi od ojca) o tym samym kształcie' }
+    ],
+    examples: [
+      {
+        title: 'Zadanie 1: Liczba chromosomów w komórkach kota (2n = 38)',
+        task: 'Komórka naskórka kota zawiera 38 chromosomów. Ile chromosomów znajduje się w komórce wątroby kota po mitozie, a ile w plemniku po mejozie?',
+        steps: [
+          '1. Komórka wątroby jest komórką somatyczną powstającą przez mitozę -> zachowuje liczbę 2n = 38 chromosomów.',
+          '2. Plemnik jest gametą powstającą przez mejozę (redukcja o połowę) -> zawiera 1n = 38 : 2 = 19 chromosomów.',
+          '3. Odpowiedź: W komórce wątroby jest 38 chromosomów, a w plemniku 19 chromosomów.'
+        ]
+      },
+      {
+        title: 'Zadanie 2: Rozpoznawanie faz mitozy na schemacie',
+        task: 'Na schemacie mikroskopowym widać chromosomy ustawione równo w jednej linii na środku komórki (w płaszczyźnie równikowej). Jaka to faza i co nastąpi bezpośrednio po niej?',
+        steps: [
+          '1. Ustawienie chromosomów w płaszczyźnie równikowej (płytka metafazowa) to cecha charakterystyczna METAFAZY.',
+          '2. Bezpośrednio po metafazie następuje ANAFAZA, podczas której chromatydy siostrzane rozdzielają się i wędrują do przeciwległych biegunów komórki.'
+        ]
+      }
+    ],
+    quiz: [
+      { q: 'Ile chromosomów znajduje się w ludzkiej komórce jajowej?', options: ['46', '23', '22'], answer: 1, exp: 'Komórka jajowa jest gametą haploidalną (1n), więc zawiera 23 chromosomy.' },
+      { q: 'W której fazie mitozy chromosomy ustawiają się w płaszczyźnie równikowej?', options: ['Profazie', 'Metafazie', 'Anafazie'], answer: 1, exp: 'W metafazie chromosomy tworzą płytkę metafazową na środku komórki.' },
+      { q: 'Jaki jest rezultat podziału mejotycznego jednej komórki diploidalnej (2n)?', options: ['4 różne komórki haploidalne (1n)', '2 identyczne komórki diploidalne (2n)', '4 identyczne komórki diploidalne (2n)'], answer: 0, exp: 'Mejoza daje 4 zróżnicowane genetycznie komórki o zredukowanej liczbie chromosomów (1n).' }
+    ]
+  }
+};
+
+function generateDomainContent(grade, subject, topicTitle, idx, totalInSubject) {
+  if (RICH_TEMPLATES[topicTitle]) {
+    return RICH_TEMPLATES[topicTitle];
+  }
+
+  const colonIdx = topicTitle.indexOf(':');
+  const dashIdx = topicTitle.indexOf('–');
+  let coreName = topicTitle;
+  let subFocus = topicTitle;
+  if (colonIdx !== -1) {
+    coreName = topicTitle.slice(0, colonIdx).trim();
+    subFocus = topicTitle.slice(colonIdx + 1).trim();
+  } else if (dashIdx !== -1) {
+    coreName = topicTitle.slice(0, dashIdx).trim();
+    subFocus = topicTitle.slice(dashIdx + 1).trim();
+  }
+
+  const parts = subFocus.split(/,| oraz | i /).map(s => s.trim()).filter(s => s.length > 2);
+  const p1 = parts[0] || coreName;
+  const p2 = parts[1] || subFocus;
+  const p3 = parts[2] || `zastosowania praktyczne w klasie ${grade}`;
+
+  const domainMap = {
+    'Matematyka': {
+      theory: [
+        {
+          title: `1. Definicje, pojęcia podstawowe i zapis symboliczny: ${coreName}`,
+          content: `Dział "${topicTitle}" (Klasa ${grade}) obejmuje kluczowe pojęcia: ${subFocus}. W matematyce każde pojęcie posiada ścisłą definicję, którą musisz bezbłędnie stosować na sprawdzianie. Zwróć uwagę na relacje między elementami (${p1} oraz ${p2}), własności działań oraz warunki istnienia rozwiązań (np. zakaz dzielenia przez zero, nieujemność wyrażenia pod pierwiastkiem kwadratowym czy warunek trójkąta).`
+        },
+        {
+          title: `2. Twierdzenia, własności i algorytm rozwiązywania zadań`,
+          content: `Podczas rozwiązywania zadań z tematu "${coreName}" stosuj zawsze uporządkowany algorytm: (1) Wypisz wszystkie dane liczbowe i uzgodnij jednostki; (2) Dobierz odpowiedni wzór lub twierdzenie wiążące ${p1} z ${p2}; (3) Wykonaj przekształcenia algebraiczne lub rachunki pisemne, zachowując kolejność wykonywania działań; (4) Sprawdź, czy otrzymany wynik ma sens logiczny i zapisz pełną odpowiedź.`
+        },
+        {
+          title: `3. Powiązania z zadaniami tekstowymi i egzaminacyjnymi (${p3})`,
+          content: `Na sprawdzianach oraz w arkuszach egzaminacyjnych zagadnienie "${coreName}" bardzo często łączy się z zadaniami tekstowymi i geometrycznymi (${p3}). Pamiętaj, że w zadaniach otwartych punktowany jest każdy poprawny etap rozumowania — zapisanie równania, wyznaczenie niewiadomej pośredniej czy poprawny rysunek pomocniczy z oznaczeniami.`
+        }
+      ],
+      comparison: {
+        headers: ['Element zagadnienia', 'Zasada / Własność', 'Zastosowanie na sprawdzianie'],
+        rows: [
+          [p1, 'Podstawowa definicja i własności liczbowe/geometryczne', 'Zadania zamknięte (prawda/fałsz, wybór wielokrotny)'],
+          [p2, 'Zależności obliczeniowe i przekształcenia krok po kroku', 'Zadania otwarte wymagające pełnego toku obliczeń'],
+          [p3, 'Łączenie własności z treścią zadania praktycznego', 'Zadania tekstowe z uzasadnieniem i odpowiedzią']
+        ]
+      },
+      formulas: [
+        { expr: `${coreName}  <=>  Analiza: ${p1}`, desc: 'Główna zależność obowiązująca w całym dziale' },
+        { expr: `Kolejność: 1. Nawiasy -> 2. Potęgi/Pierwiastki -> 3. Mnożenie/Dzielenie -> 4. Dodawanie/Odejmowanie`, desc: 'Bezwzględna reguła kolejności wykonywania działań' },
+        { expr: `Sprawdzenie: Podstawienie wyniku do warunków zadania`, desc: 'Gwarancja wyeliminowania błędów rachunkowych na sprawdzianie' }
+      ],
+      traps: [
+        { wrong: `Pominięcie uzgodnienia jednostek lub zmiana znaku przy przenoszeniu wyrazów w temacie "${coreName}"`, right: 'Zawsze zamień wszystkie wielkości na tę samą jednostkę przed podstawieniem do wzoru i zmieniaj znak przy przenoszeniu na drugą stronę równania' },
+        { wrong: 'Zakończenie obliczeń na wyniku pośrednim zamiast odpowiedzieć na pytanie z treści zadania', right: 'Przeczytaj ponownie ostatnie zdanie polecenia i upewnij się, że obliczyłeś dokładnie szukaną wielkość' },
+        { wrong: 'Brak zapisu obliczeń pośrednich w zadaniu otwartym', right: 'Zapisuj każdy krok obliczeń — za poprawną metodę otrzymujesz punkty nawet przy drobnym błędzie rachunkowym' }
+      ],
+      examples: [
+        {
+          title: `Zadanie 1 (Standard sprawdzianowy): ${coreName}`,
+          task: `Wykorzystaj własności z zakresu "${topicTitle}", aby wyznaczyć szukaną wartość dla danych spełniających warunek zadania (${p1}).`,
+          steps: [
+            `Krok 1 (Dane i analiza): Zapisujemy dane z treści zadania oraz określamy zależność opisującą ${p1}.`,
+            `Krok 2 (Obliczenia): Stosujemy odpowiedni wzór lub przekształcenie dla ${p2}, dbając o poprawną kolejność działań.`,
+            `Krok 3 (Weryfikacja i odpowiedź): Sprawdzamy zgodność wyniku z założeniami zadania i formułujemy pełną odpowiedź.`
+          ]
+        },
+        {
+          title: `Zadanie 2 (Zadanie złożone): Zastosowanie ${p2}`,
+          task: `Rozwiąż zadanie tekstowe łączące ${p1} oraz ${p3}, zapisując pełny tok rozumowania.`,
+          steps: [
+            `Krok 1: Wprowadzamy oznaczenie niewiadomej (np. x) i układamy zależność algebraiczną lub geometryczną.`,
+            `Krok 2: Rozwiązujemy otrzymane równanie lub obliczamy brakujące wielkości pośrednie.`,
+            `Krok 3: Podajemy ostateczny wynik wraz z odpowiednią jednostką.`
+          ]
+        }
+      ],
+      quiz: [
+        { q: `Który element stanowi fundament tematu "${coreName}" w klasie ${grade}?`, options: [p1, 'Zasada zachowania ładunku elektrycznego', 'Odmiana rzeczownika przez przypadki'], answer: 0, exp: `Zagadnienie "${p1}" jest głównym filarem lekcji "${topicTitle}".` },
+        { q: `Co należy zrobić w pierwszej kolejności przed podstawieniem danych do wzoru w zadaniu z "${coreName}"?`, options: ['Uzgodnić jednostki wszystkich wielkości', 'Pominąć dane z treści zadania', 'Zaokrąglić wszystkie liczby do pełnych setek'], answer: 0, exp: 'Uzgodnienie jednostek zapobiega najczęstszym błędom obliczeniowym.' },
+        { q: `Jak zweryfikować poprawność rozwiązania w zadaniu z zakresu "${p2}"?`, options: ['Sprawdzić zgodność wyniku z warunkami zadania', 'Zostawić zadanie bez odpowiedzi', 'Zmienić treść polecenia'], answer: 0, exp: 'Weryfikacja wyniku z warunkami zadania pozwala wykryć ewentualne pomyłki rachunkowe.' }
+      ]
+    },
+    'Fizyka': {
+      theory: [
+        {
+          title: `1. Zjawisko fizyczne i wielkości opisujące: ${coreName}`,
+          content: `W lekcji "${topicTitle}" (Klasa ${grade}) analizujemy zjawiska fizyczne związane z: ${subFocus}. Każda wielkość fizyczna posiada swój symbol literowy, definicję oraz podstawową jednostkę w układzie SI. Zrozumienie zależności przyczynowo-skutkowych (${p1}) pozwala przewidzieć zachowanie układu bez zgadywania.`
+        },
+        {
+          title: `2. Prawa fizyki, wzory i analiza wykresów (${p2})`,
+          content: `Zależności ilościowe w tym dziale opisują ścisłe prawa fizyki (${p2}). Na sprawdzianie musisz potrafić nie tylko podstawić dane do wzoru głównego, ale także przekształcić wzór, aby wyznaczyć dowolną szukaną wielkość, oraz odczytać dane z wykresów zależności fizycznych.`
+        },
+        {
+          title: `3. Zastosowania w przyrodzie, technice i życiu codziennym (${p3})`,
+          content: `Zjawiska z zakresu "${coreName}" obserwujemy każdego dnia w otaczającym świecie i urządzeniach technicznych (${p3}). W zadaniach opisowych ("Wyjaśnij, dlaczego...") zawsze powołuj się na konkretne prawo fizyki lub wielkość fizyczną, zamiast odpowiadać potocznie.`
+        }
+      ],
+      comparison: {
+        headers: ['Aspekt fizyczny', 'Opis merytoryczny', 'Jednostka SI / Wskazówka'],
+        rows: [
+          [p1, 'Podstawowa wielkość fizyczna lub zjawisko z lekcji', 'Zawsze przeliczaj na jednostki podstawowe SI (m, kg, s, N, J, W, Pa, A, V, Ω)'],
+          [p2, 'Zależność matematyczna między wielkościami', 'Umiejętność przekształcania wzoru na każdą zmienną'],
+          [p3, 'Praktyczne występowanie zjawiska w przyrodzie i technice', 'Uzasadnienie w oparciu o prawa fizyki']
+        ]
+      },
+      formulas: [
+        { expr: `Układ SI: długość [m], masa [kg], czas [s], siła [N], energia/praca [J], moc [W]`, desc: 'Podstawowe jednostki układu SI wymagane przed obliczeniami' },
+        { expr: `Przedrostki: mili (m) = 10⁻³ | centy (c) = 10⁻² | kilo (k) = 10³ | mega (M) = 10⁶`, desc: 'Przeliczniki przedrostków jednostek w zadaniach fizycznych' },
+        { expr: `Schemat zadania: Dane (w SI) -> Szukane -> Wzór -> Przekształcenie -> Obliczenia z jednostkami`, desc: 'Obowiązkowy zapis rozwiązania zadania rachunkowego na sprawdzianie' }
+      ],
+      traps: [
+        { wrong: 'Podstawianie do wzoru minut zamiast sekund, centymetrów zamiast metrów lub gramów zamiast kilogramów', right: 'Zawsze w kolumnie "Dane" przelicz wszystkie wielkości na jednostki podstawowe układu SI!' },
+        { wrong: 'Podawanie samej liczby jako wyniku bez jednostki fizycznej', right: 'Wynik w fizyce bez jednostki jest niepełny — zawsze wpisuj jednostkę przy wyniku końcowym' },
+        { wrong: 'Mylenie masy ciała [kg] z ciężarem ciała [N]', right: 'Masa jest stała w całym wszechświecie [kg], a ciężar to siła grawitacji Fg = m·g [N]' }
+      ],
+      examples: [
+        {
+          title: `Zadanie 1 (Rachunkowe SI): ${coreName}`,
+          task: `Wypisz dane, przelicz je na jednostki podstawowe układu SI i oblicz szukaną wielkość dla zjawiska: ${p1}.`,
+          steps: [
+            '1. Dane i Szukane: Wypisujemy wszystkie podane wielkości wraz z symbolami i zamieniamy na jednostki SI.',
+            '2. Wzór: Zapisujemy wzór główny opisujący zależność i w razie potrzeby przekształcamy go.',
+            '3. Obliczenia i odpowiedź: Podstawiamy liczby wraz z jednostkami, skracamy jednostki i zapisujemy odpowiedź.'
+          ]
+        },
+        {
+          title: `Zadanie 2 (Zadanie problemowe): Wyjaśnij zjawisko (${p2})`,
+          task: `Wyjaśnij przebieg zjawiska związanego z "${p2}" oraz wskaż jego praktyczne zastosowanie (${p3}).`,
+          steps: [
+            `1. Identyfikujemy prawo fizyki rządzące procesem: ${p1}.`,
+            `2. Wskazujemy, jak zmiana jednego parametru wpływa na drugi (${p2}).`,
+            `3. Podajemy konkretny przykład zastosowania w technice lub przyrodzie (${p3}).`
+          ]
+        }
+      ],
+      quiz: [
+        { q: `Czego dotyczy główne zagadnienie lekcji "${coreName}"?`, options: [p1, 'Budowy jądra komórkowego', 'Rozbiorów Rzeczypospolitej'], answer: 0, exp: `Lekcja "${topicTitle}" szczegółowo wyjaśnia zagadnienie: ${p1}.` },
+        { q: 'Co należy zrobić z danymi wyrażonymi w minutach, kilometrach lub gramach przed podstawieniem do wzoru SI?', options: ['Przeliczyć na sekundy, metry i kilogramy', 'Zostawić bez zmian', 'Pomnożyć przez 100'], answer: 0, exp: 'Obliczenia we wzorach fizycznych wymagają ujednolicenia do jednostek podstawowych SI.' },
+        { q: 'Który element jest obowiązkowy przy zapisywaniu wyniku zadania obliczeniowego z fizyki?', options: ['Odpowiednia jednostka fizyczna', 'Kolorowy podkreślnik', 'Tylko sama cyfra bez jednostki'], answer: 0, exp: 'Każda wielkość fizyczna składa się z wartości liczbowej i jednostki.' }
+      ]
+    },
+    'Chemia': {
+      theory: [
+        {
+          title: `1. Budowa substancji, wzory i nazewnictwo: ${coreName}`,
+          content: `Temat "${topicTitle}" (Klasa ${grade}) koncentruje się na budowie, właściwościach i przemianach substancji chemicznych: ${subFocus}. W chemii kluczowe jest poprawne zapisywanie symboli pierwiastków, wzorów sumarycznych i strukturalnych oraz stosowanie systematycznego nazewnictwa chemicznego (${p1}).`
+        },
+        {
+          title: `2. Przebieg reakcji chemicznych i równania reakcji (${p2})`,
+          content: `Każda przemiana chemiczna (${p2}) musi być zapisana zgodnie z prawem zachowania masy — liczba atomów każdego pierwiastka po stronie substratów musi być równa liczbie atomów po stronie produktów. Współczynniki stechiometryczne dopisujemy wyłącznie PRZED wzorem związku chemicznego, nigdy nie zmieniając indeksów dolnych wewnątrz wzoru!`
+        },
+        {
+          title: `3. Doświadczenia chemiczne, obserwacje i zastosowania (${p3})`,
+          content: `Na sprawdzianach z chemii często pojawiają się opisy doświadczeń (${p3}). Pamiętaj o ścisłym rozróżnieniu OBSERWACJI (to, co widzimy, czujemy lub słyszymy: zmiana barwy wskaźnika, wytrącenie osadu, wydzielanie pęcherzyków gazu) od WNIOSKU (stwierdzenie, jaka reakcja zaszła i jaki produkt powstał).`
+        }
+      ],
+      comparison: {
+        headers: ['Etap analizy chemicznej', 'Zasada postępowania', 'Przykład / Wskazówka'],
+        rows: [
+          ['Obserwacje doświadczenia', 'Opisujemy tylko to, co rejestrują zmysły', 'Roztwór zmienia barwę / wydziela się bezbarwny gaz / strąca się osad'],
+          ['Wniosek z doświadczenia', 'Wyjaśnienie chemiczne na podstawie obserwacji', 'Zaszła reakcja chemiczna, w której powstał dany związek'],
+          ['Równanie reakcji', 'Zapis substratów i produktów z dobranymi współczynnikami', 'Współczynniki wpisujemy tylko przed wzorem związku']
+        ]
+      },
+      formulas: [
+        { expr: `Prawo zachowania masy:  m_substratów = m_produktów`, desc: 'Łączna masa substancji przed reakcją jest równa masie produktów po reakcji' },
+        { expr: `Obserwacje (co widać/słychać)  ≠  Wniosek (jaki związek powstał)`, desc: 'Kluczowe rozróżnienie w zadaniach doświadczalnych na sprawdzianie' },
+        { expr: `Wartościowość: I (Na, K, H), II (Ca, Mg, O), III (Al, Fe(III))`, desc: 'Podstawa poprawnego ustalania wzorów sumarycznych metodą na krzyż' }
+      ],
+      traps: [
+        { wrong: 'Zmienianie indeksów dolnych we wzorze podczas uzgadniania równania reakcji (np. H₂O -> H₂O₂)', right: 'Indeksy dolne wynikają z wartościowości i są nienaruszalne — dopisujemy tylko współczynniki PRZED wzorem!' },
+        { wrong: 'Wpisywanie nazwy powstałego gazu (np. "wydzielił się wodór") w rubryce "Obserwacje"', right: 'W obserwacjach piszemy "wydzieliły się pęcherzyki bezbarwnego gazu", a nazwę gazu podajemy we "Wniosku"' },
+        { wrong: 'Mylenie zjawiska fizycznego (np. topnienie, rozpuszczanie cukru) z reakcją chemiczną', right: 'W reakcji chemicznej powstaje nowa substancja o innych właściwościach niż substraty' }
+      ],
+      examples: [
+        {
+          title: `Zadanie 1 (Równanie i analiza): ${coreName}`,
+          task: `Zapisz schemat oraz równanie przemiany dotyczącej "${p1}" i dobierz odpowiednie współczynniki stechiometryczne.`,
+          steps: [
+            '1. Ustalamy poprawne wzory sumaryczne wszystkich substratów i produktów na podstawie wartościowości.',
+            '2. Zapisujemy substraty po lewej stronie strzałki, a produkty po prawej stronie.',
+            '3. Dobieramy współczynniki stechiometryczne przed wzorami tak, aby liczba atomów każdego pierwiastka po obu stronach była jednakowa.'
+          ]
+        },
+        {
+          title: `Zadanie 2 (Doświadczenie chemiczne): ${p2}`,
+          task: `Sformułuj obserwacje oraz wniosek do doświadczenia ilustrującego zagadnienie: ${p2}.`,
+          steps: [
+            '1. Obserwacje: Opisujemy widoczne zmiany (np. zmianę barwy wskaźnika, roztwarzanie metalu, wydzielanie gazu lub wytrącenie osadu).',
+            '2. Wniosek: Wyjaśniamy, jaka reakcja chemiczna zaszła i jakie właściwości wykazują badane substancje.'
+          ]
+        }
+      ],
+      quiz: [
+        { q: `Które pojęcie jest głównym tematem lekcji "${coreName}"?`, options: [p1, 'Bitwa pod Grunwaldem z 1410 roku', 'Podział zdania na podmiot i orzeczenie'], answer: 0, exp: `Lekcja "${topicTitle}" omawia szczegółowo zagadnienie: ${p1}.` },
+        { q: 'Gdzie wolno dopisywać liczby podczas uzgadniania współczynników w równaniu reakcji chemicznej?', options: ['Wyłącznie przed całym wzorem substancji', 'Wewnątrz wzoru między symbolami pierwiastków', 'Zamiast indeksów dolnych'], answer: 0, exp: 'Współczynniki stechiometryczne wpisujemy wyłącznie przed wzorami substratów i produktów.' },
+        { q: 'Co należy zapisać w rubryce "Obserwacje" podczas opisu doświadczenia chemicznego?', options: ['To, co bezpośrednio widać, słychać lub czuć (np. zmianę barwy, wydzielanie gazu)', 'Wzór sumaryczny otrzymanego związku', 'Numer grupy i okresu w układzie okresowym'], answer: 0, exp: 'Obserwacje to opis zjawisk rejestrowanych zmysłami, natomiast identyfikacja substancji należy do wniosków.' }
+      ]
+    },
+    'Biologia': {
+      theory: [
+        {
+          title: `1. Budowa, funkcje i przystosowania biologiczne: ${coreName}`,
+          content: `W lekcji "${topicTitle}" (Klasa ${grade}) poznajemy budowę, czynności życiowe i przystosowania organizmów oraz układów narządów: ${subFocus}. W biologii obowiązuje żelazna zasada: BUDOWA ZAWSZE WYNIKA Z PEŁNIONEJ FUNKCJI. Omawiając ${p1}, zawsze łącz cechy anatomiczne z ich rolą dla przeżycia organizmu.`
+        },
+        {
+          title: `2. Przebieg procesów życiowych i zależności (${p2})`,
+          content: `Procesy zachodzące w komórkach, narządach i ekosystemach (${p2}) wymagają precyzyjnego określenia substratów, produktów, miejsca zachodzenia oraz czynników regulujących ich przebieg. Zwróć uwagę na powiązania między kolejnymi etapami oraz mechanizmy utrzymujące równowagę wewnętrzną (homeostazę).`
+        },
+        {
+          title: `3. Znaczenie w przyrodzie, profilaktyka i ochrona (${p3})`,
+          content: `Ostatni filar tematu obejmuje rolę omawianych struktur lub organizmów w przyrodzie i gospodarce człowieka, a także zasady profilaktyki zdrowotnej oraz ochrony bioróżnorodności (${p3}).`
+        }
+      ],
+      comparison: {
+        headers: ['Poziom analizy biologicznej', 'Kluczowe zagadnienie', 'Jak odpowiadać na sprawdzianie'],
+        rows: [
+          ['Budowa i struktura', p1, 'Wskaż elementy budowy i powiąż je z pełnioną funkcją'],
+          ['Proces / Mechanizm', p2, 'Podaj miejsce zachodzenia, przebieg krok po kroku i efekt końcowy'],
+          ['Znaczenie / Profilaktyka', p3, 'Wymień konkretne przykłady znaczenia w przyrodzie lub ochrony zdrowia']
+        ]
+      },
+      formulas: [
+        { expr: `Zasada biologiczna:  Budowa struktury  --->  Pełniona funkcja`, desc: 'Podstawowy klucz do uzasadniania przystosowań organizmów na sprawdzianie' },
+        { expr: `Hierarchia: Komórka -> Tkanka -> Narząd -> Układ narządów -> Organizm`, desc: 'Poziomy organizacji ciała organizmów wielokomórkowych' },
+        { expr: `Metoda naukowa: Problem badawczy -> Hipoteza -> Próba badawcza i kontrolna -> Wniosek`, desc: 'Zasada projektowania doświadczeń biologicznych (tylko 1 zmienna różni próby!)' }
+      ],
+      traps: [
+        { wrong: 'Mylenie obserwacji z doświadczeniem biologicznym', right: 'W obserwacji nie ingerujemy w obiekt, a w doświadczeniu celowo zmieniamy jeden czynnik i porównujemy próbę badawczą z kontrolną' },
+        { wrong: 'Ogólnikowe odpowiedzi typu "bo tak jest przystosowany" bez wskazania cechy budowy', right: 'Zawsze podaj konkretną cechę budowy (np. duża powierzchnia wymiany gazowej, opływowy kształt) i jej skutek' },
+        { wrong: 'Mylenie antybiotyków ze szczepionkami lub surowicą', right: 'Antybiotyki zwalczają bakterie (nie działają na wirusy!), szczepionka daje odporność czynną, a surowica bierną' }
+      ],
+      examples: [
+        {
+          title: `Zadanie 1 (Budowa a funkcja): ${coreName}`,
+          task: `Wykaż związek między budową a funkcją struktur omawianych w temacie "${p1}".`,
+          steps: [
+            `1. Wskazujemy konkretną cechę budowy charakterystyczną dla ${p1}.`,
+            `2. Wyjaśniamy, w jaki sposób ta cecha usprawnia wykonywanie funkcji życiowej (${p2}).`,
+            `3. Formułujemy zwięzły wniosek łączący budowę z funkcją.`
+          ]
+        },
+        {
+          title: `Zadanie 2 (Analiza doświadczenia): ${p2}`,
+          task: `Zaprojektuj lub zinterpretuj doświadczenie badające wpływ wybranego czynnika na przebieg procesu: ${p2}.`,
+          steps: [
+            '1. Rozróżniamy próbę badawczą (z działaniem badanego czynnika) od próby kontrolnej (bez działania czynnika, w warunkach naturalnych).',
+            '2. Porównujemy wyniki obu prób i formułujemy wniosek odnoszący się bezpośrednio do hipotezy.'
+          ]
+        }
+      ],
+      quiz: [
+        { q: `Które zagadnienie jest głównym przedmiotem lekcji "${coreName}"?`, options: [p1, 'Obliczanie pola trapezu równoramiennego', 'Zasady pisowni partykuły "by"'], answer: 0, exp: `Lekcja "${topicTitle}" szczegółowo omawia zagadnienie: ${p1}.` },
+        { q: 'Czym różni się próba badawcza od próby kontrolnej w doświadczeniu biologicznym?', options: ['Tylko jednym badanym czynnikiem', 'Wszystkimi warunkami jednocześnie', 'Niczym, obie próby są identyczne'], answer: 0, exp: 'Aby wynik doświadczenia był wiarygodny, próba badawcza i kontrolna mogą różnić się wyłącznie jednym badanym czynnikiem.' },
+        { q: 'Jak należy uzasadniać przystosowanie organizmu do środowiska na sprawdzianie z biologii?', options: ['Wskazać konkretną cechę budowy i wyjaśnić jej funkcję', 'Napisać wyłącznie nazwę gatunkową po łacinie', 'Pominąć opis budowy'], answer: 0, exp: 'Klucz oceniania wymaga połączenia cechy morfologicznej lub anatomicznej z funkcją, jaką ona pełni.' }
+      ]
+    }
+  };
+
+  if (domainMap[subject]) {
+    return domainMap[subject];
+  }
+
+  const isHumanities = ['Język Polski', 'Historia', 'WOS'].includes(subject);
+  const isLanguage = subject === 'Język Angielski';
+  const isGeoNature = ['Geografia', 'Przyroda', 'Przyroda i Świat'].includes(subject);
+
+  if (isLanguage) {
+    return {
+      theory: [
+        {
+          title: `1. Zasady gramatyczne i struktura zdań: ${coreName}`,
+          content: `W lekcji "${topicTitle}" (Klasa ${grade}) opanowujemy konstrukcje językowe obejmujące: ${subFocus}. W języku angielskim kluczowy jest szyk zdania (Podmiot + Orzeczenie + Dopełnienie), dobór właściwego operatora w pytaniach i przeczeniach oraz rozpoznawanie charakterystycznych określeń czasu i kontekstu użycia (${p1}).`
+        },
+        {
+          title: `2. Tworzenie twierdzeń, przeczeń i pytań oraz wyjątki (${p2})`,
+          content: `Przećwicz wszystkie trzy formy każdego zagadnienia (${p2}): zdania twierdzące (Affirmative), przeczące (Negative) oraz pytające (Questions) wraz z krótkimi odpowiedziami (Short answers). Zwróć szczególną uwagę na formy nieregularne, końcówki fleksyjne oraz różnice między językiem polskim a angielskim.`
+        },
+        {
+          title: `3. Zastosowanie w komunikacji, transformacjach i wypowiedzi pisemnej (${p3})`,
+          content: `Na sprawdzianach i egzaminie ósmoklasisty zagadnienia z zakresu "${coreName}" sprawdzane są w zadaniach na uzupełnianie luk, tłumaczenie fragmentów zdań, transformacje ze słowem kluczem oraz w wypowiedzi pisemnej (${p3}).`
+        }
+      ],
+      comparison: {
+        headers: ['Typ zdania / Element', 'Schemat budowy', 'Wskazówka egzaminacyjna'],
+        rows: [
+          ['Zdanie twierdzące (+)', 'Subject + Verb / Auxiliary + Object', 'Pamiętaj o końcówkach osobowych i formach nieregularnych'],
+          ['Zdanie przeczące (-)', 'Subject + Auxiliary + not + Base Verb', 'Po operatorze przeczącym czasownik główny wraca do formy podstawowej'],
+          ['Pytanie (?)', '(Wh-word) + Auxiliary + Subject + Base Verb?', 'Pytania tworzymy przez inwersję lub właściwy operator']
+        ]
+      },
+      formulas: [
+        { expr: `Szyk zdania angielskiego:  Podmiot (S) + Czasownik (V) + Dopełnienie (O) + Miejsce + Czas`, desc: 'Podstawowy szyk zdania twierdzącego w języku angielskim' },
+        { expr: `Pytania szczegółowe:  Wh-word + Operator + Podmiot + Czasownik główny?`, desc: 'Uniwersalny schemat budowania pytań w języku angielskim' },
+        { expr: `Kluczowy zakres lekcji:  ${p1}  |  ${p2}`, desc: 'Elementy wymagane do bezbłędnego rozwiązania testu gramatycznego' }
+      ],
+      traps: [
+        { wrong: 'Dodawanie końcówki -s lub -ed do czasownika głównego w pytaniach i przeczeniach (np. "Does she likes?", "Did he went?")', right: 'Gdy w zdaniu pojawia się operator (does, did, doesn’t, didn’t), czasownik główny ZAWSZE wraca do formy podstawowej (bezokolicznika)!' },
+        { wrong: 'Dosłowne tłumaczenie polskich konstrukcji słowo w słowo', right: 'Stosuj naturalne angielskie kolokacje, przyimki i konstrukcje charakterystyczne dla danego czasu' },
+        { wrong: 'Brak wielkiej litery w zaimku "I", dniach tygodnia, miesiącach oraz nazwach języków i narodowości', right: 'W języku angielskim zaimek "I" (ja), dni tygodnia, miesiące i narodowości piszemy ZAWSZE wielką literą' }
+      ],
+      examples: [
+        {
+          title: `Zadanie 1 (Transformacja i uzupełnianie luk): ${coreName}`,
+          task: `Uzupełnij zdania poprawną formą gramatyczną z zakresu "${p1}", zwracając uwagę na określenia czasu i rodzaj zdania (+ / - / ?).`,
+          steps: [
+            '1. Określ, czy zdanie jest twierdzeniem, przeczeniem czy pytaniem oraz kto wykonuje czynność (osoba i liczba).',
+            '2. Sprawdź słowa kluczowe wskazujące na czas lub konstrukcję gramatyczną.',
+            '3. Zastosuj właściwą formę czasownika lub operatora i sprawdź pisownię (podwajanie spółgłosek, zmiana -y na -ie).'
+          ]
+        },
+        {
+          title: `Zadanie 2 (Tłumaczenie fragmentów zdań): ${p2}`,
+          task: `Przetłumacz na język angielski fragmenty zdań wykorzystujące konstrukcje z tematu: ${p2}.`,
+          steps: [
+            '1. Zidentyfikuj strukturę gramatyczną odpowiadającą polskiemu znaczeniu.',
+            '2. Zadbaj o poprawny szyk wyrazów, przedimki (a/an/the) oraz przyimki.'
+          ]
+        }
+      ],
+      quiz: [
+        { q: `Co jest głównym tematem tej lekcji języka angielskiego?`, options: [p1, 'Budowa układu krwionośnego człowieka', 'Obliczanie gęstości substancji'], answer: 0, exp: `Lekcja "${topicTitle}" skupia się na zagadnieniu: ${p1}.` },
+        { q: 'W jakiej formie występuje czasownik główny po operatorach "does", "did", "doesn’t", "didn’t"?', options: ['W formie podstawowej (bez końcówek -s i -ed)', 'Zawsze z końcówką -ing', 'Zawsze w III formie'], answer: 0, exp: 'Operator przejmuje wykładnik czasu i osoby, więc czasownik główny wraca do bezokolicznika.' },
+        { q: 'Które wyrazy w języku angielskim piszemy ZAWSZE wielką literą?', options: ['Zaimek "I", dni tygodnia, miesiące i narodowości', 'Wszystkie czasowniki regularne', 'Wyłącznie nazwy zwierząt'], answer: 0, exp: 'W języku angielskim wielką literą piszemy m.in. zaimek I, dni tygodnia, miesiące, języki i narodowości.' }
+      ]
+    };
+  }
+
+  if (isGeoNature) {
+    return {
+      theory: [
+        {
+          title: `1. Środowisko przyrodnicze, położenie i procesy: ${coreName}`,
+          content: `W lekcji "${topicTitle}" (Klasa ${grade}) analizujemy zjawiska, procesy i regiony obejmujące: ${subFocus}. Zwróć uwagę na związki przyczynowo-skutkowe między położeniem geograficznym, klimatem, rzeźbą terenu, wodami, glebami a światem roślin i zwierząt (${p1}).`
+        },
+        {
+          title: `2. Praca z mapą, danymi statystycznymi i obliczenia (${p2})`,
+          content: `Kluczową umiejętnością w zakresie "${p2}" jest sprawne czytanie map ogólnogeograficznych i tematycznych, odczytywanie wykresów (klimatogramów, piramid wieku, wykresów struktury) oraz wykonywanie obliczeń (skala, wysokość bezwzględna i względna, współrzędne, czas słoneczny lub wskaźniki demograficzne).`
+        },
+        {
+          title: `3. Działalność człowieka i ochrona środowiska (${p3})`,
+          content: `Omawiając gospodarkę oraz relacje człowiek–przyroda (${p3}), zwróć uwagę na uwarunkowania przyrodnicze i pozaprzyrodnicze rozwoju rolnictwa, przemysłu i turystyki oraz na zasady zrównoważonego rozwoju.`
+        }
+      ],
+      comparison: {
+        headers: ['Element analizy', 'Cechy charakterystyczne', 'Umiejętność na sprawdzianie'],
+        rows: [
+          ['Środowisko przyrodnicze', p1, 'Wyjaśnianie zależności między klimatem, rzeźbą terenu a roślinnością'],
+          ['Mapa i obliczenia', p2, 'Odczytywanie informacji z mapy, legendy oraz wykresów'],
+          ['Człowiek i gospodarka', p3, 'Wskazywanie skutków działalności człowieka i metod ochrony przyrody']
+        ]
+      },
+      formulas: [
+        { expr: `Zależność przyrodnicza:  Położenie -> Klimat -> Wody i Gleby -> Roślinność i Zwierzęta`, desc: 'Łańcuch powiązań komponentów środowiska geograficznego' },
+        { expr: `Wysokość względna = Wysokość bezwzględna punktu A - Wysokość bezwzględna punktu B`, desc: 'Obliczanie różnicy wysokości między dwoma punktami na mapie' },
+        { expr: `Kluczowy zakres:  ${p1}  |  ${p2}`, desc: 'Główne zagadnienia wymagane z tego działu' }
+      ],
+      traps: [
+        { wrong: 'Mylenie wysokości bezwzględnej (n.p.m.) z wysokością względną (od podnóża)', right: 'Wysokość bezwzględną mierzymy zawsze od poziomu morza (0 m n.p.m.), a względną względem innego punktu na lądzie' },
+        { wrong: 'Mylenie szerokości geograficznej (N/S, 0°–90°) z długością geograficzną (E/W, 0°–180°)', right: 'Równoleżniki wyznaczają szerokość (N/S), a południki wyznaczają długość geograficzną (E/W)' },
+        { wrong: 'Opisywanie pogody zamiast klimatu', right: 'Pogoda to chwilowy stan atmosfery w danym miejscu, a klimat to wieloletni przebieg pogody na danym obszarze' }
+      ],
+      examples: [
+        {
+          title: `Zadanie 1 (Analiza mapy i zjawisk): ${coreName}`,
+          task: `Wyjaśnij główne prawidłowości i cechy charakterystyczne dla tematu: ${p1}.`,
+          steps: [
+            `1. Wskazujemy położenie i główne czynniki kształtujące omawiany obszar lub zjawisko (${p1}).`,
+            `2. Wyjaśniamy powiązania między poszczególnymi elementami środowiska (${p2}).`,
+            `3. Podajemy konkretne przykłady z mapy (nazwy krain, rzek, szczytów, państw lub parków narodowych).`
+          ]
+        },
+        {
+          title: `Zadanie 2 (Zależności przyczynowo-skutkowe): ${p2}`,
+          task: `Przedstaw wpływ warunków naturalnych na działalność człowieka w zakresie: ${p3}.`,
+          steps: [
+            '1. Wymieniamy warunki sprzyjające oraz bariery rozwojowe.',
+            '2. Formułujemy wniosek dotyczący gospodarowania zasobami i ochrony przyrody.'
+          ]
+        }
+      ],
+      quiz: [
+        { q: `Czego dotyczy główny temat lekcji "${coreName}"?`, options: [p1, 'Odmiany czasownika przez tryby', 'Wiązań kowalencyjnych w cząsteczce wody'], answer: 0, exp: `Lekcja "${topicTitle}" omawia zagadnienie: ${p1}.` },
+        { q: 'Od jakiego poziomu mierzymy wysokość bezwzględną punktu na Ziemi?', options: ['Od średniego poziomu morza (0 m n.p.m.)', 'Od dna najbliższej doliny rzecznej', 'Od poziomu szczytu Rysów'], answer: 0, exp: 'Wysokość bezwzględna to wysokość mierzona względem poziomu morza (n.p.m.).' },
+        { q: 'Co odróżnia klimat od pogody?', options: ['Klimat to wieloletni przebieg pogody na danym obszarze', 'Pogoda trwa zawsze przez cały wiek', 'Klimat dotyczy wyłącznie oceanów'], answer: 0, exp: 'Pogoda zmienia się z godziny na godzinę, natomiast klimat określa się na podstawie wieloletnich obserwacji.' }
+      ]
+    };
+  }
+
+  if (isHumanities) {
+    return {
+      theory: [
+        {
+          title: `1. Kontekst, pojęcia kluczowe i źródła: ${coreName}`,
+          content: `W lekcji "${topicTitle}" (Klasa ${grade}) zgłębiamy kluczowe zagadnienia humanistyczne: ${subFocus}. Niezależnie od tego, czy analizujesz tekst literacki, regułę gramatyczną, wydarzenie historyczne czy instytucję państwową (${p1}), pamiętaj o precyzyjnym używaniu terminologii przedmiotowej oraz osadzeniu faktów w czasie i przestrzeni.`
+        },
+        {
+          title: `2. Szczegółowa analiza mechanizmów, przyczyn i skutków (${p2})`,
+          content: `Na sprawdzianach wymagana jest umiejętność wyjaśniania związków przyczynowo-skutkowych, porównywania postaci lub zjawisk oraz analizy źródeł (${p2}). Zawsze rozdzielaj przyczyny wydarzenia (dlaczego doszło do danej sytuacji?) od jego przebiegu oraz długofalowych skutków.`
+        },
+        {
+          title: `3. Argumentacja, praca z tekstem i tworzenie wypowiedzi (${p3})`,
+          content: `W zadaniach otwartych i wypracowaniach (${p3}) stosuj zasadę: TEZA / TWIERDZENIE -> ARGUMENT -> KONKRETNY PRZYKŁAD (z lektury, źródła historycznego lub przepisu prawa) -> WNIOSEK. Taka konstrukcja gwarantuje maksymalną punktację według klucza oceniania.`
+        }
+      ],
+      comparison: {
+        headers: ['Element analizy', 'Na co zwrócić uwagę', 'Wskazówka na sprawdzian'],
+        rows: [
+          ['Pojęcia i fakty', p1, 'Zdefiniuj precyzyjnie kluczowe terminy, daty lub bohaterów'],
+          ['Przyczyny i skutki', p2, 'Łącz wydarzenia w logiczny ciąg przyczynowo-skutkowy'],
+          ['Argumentacja i tekst', p3, 'Powołuj się na konkretne przykłady z tekstu lub źródła']
+        ]
+      },
+      formulas: [
+        { expr: `Schemat argumentu:  Twierdzenie  +  Uzasadnienie  +  Konkretny przykład  +  Wniosek`, desc: 'Niezawodny model odpowiedzi w zadaniach otwartych i wypracowaniach' },
+        { expr: `Analiza procesu:  Przyczyny  --->  Przebieg i kluczowe postacie  --->  Skutki`, desc: 'Sposób porządkowania wiedzy historycznej, społecznej i literackiej' },
+        { expr: `Zakres lekcji:  ${p1}  |  ${p2}`, desc: 'Główne filary wymagane z tego tematu' }
+      ],
+      traps: [
+        { wrong: 'Streszczanie fabuły lub ogólnikowe pisanie bez odwołania do konkretnego przykładu', right: 'W wypracowaniu i zadaniach otwartych zawsze podaj konkretne wydarzenie, cytat, datę lub przepis prawny' },
+        { wrong: 'Mylenie wieku z rokiem (np. zapisywanie roku 1410 jako XIV wiek)', right: 'Rok 1410 to XV wiek (pierwsza połowa XV wieku), a rok 966 to X wiek!' },
+        { wrong: 'Brak rozróżnienia między opinią a faktem w analizie tekstu', right: 'Fakt można zweryfikować źródłowo, natomiast opinia wyraża ocenę lub pogląd autora' }
+      ],
+      examples: [
+        {
+          title: `Zadanie 1 (Analiza kluczowa): ${coreName}`,
+          task: `Wyjaśnij najważniejsze pojęcia oraz zależności z zakresu "${p1}" i podaj konkretny przykład.`,
+          steps: [
+            `1. Definiujemy pojęcie przewodnie lekcji: ${p1}.`,
+            `2. Wskazujemy najważniejsze elementy i zależności (${p2}).`,
+            `3. Przywołujemy konkretny przykład z lektury, historii lub życia publicznego (${p3}).`
+          ]
+        },
+        {
+          title: `Zadanie 2 (Argumentacja): ${p2}`,
+          task: `Sformułuj tezę i przedstaw dwa rzeczowe argumenty odnoszące się do tematu: ${topicTitle}.`,
+          steps: [
+            '1. Formułujemy jasną tezę odpowiadającą na problem postawiony w poleceniu.',
+            '2. Przedstawiamy pierwszy argument poparty konkretnym przykładem.',
+            '3. Przedstawiamy drugi argument z przykładem i podsumowujemy wypowiedź.'
+          ]
+        }
+      ],
+      quiz: [
+        { q: `Które zagadnienie stanowi główną oś lekcji "${coreName}"?`, options: [p1, 'Obliczanie pola koła i długości okręgu', 'Budowa chloroplasty i przebieg fotosyntezy'], answer: 0, exp: `Lekcja "${topicTitle}" szczegółowo omawia zagadnienie: ${p1}.` },
+        { q: 'Z jakich elementów powinien składać się pełny argument w zadaniu otwartym lub rozprawce?', options: ['Twierdzenie, uzasadnienie i konkretny przykład', 'Wyłącznie jedno zdanie bez przykładu', 'Tylko tytuł utworu bez wyjaśnienia'], answer: 0, exp: 'Pełny argument łączy twierdzenie z jego rozwinięciem oraz konkretnym przykładem.' },
+        { q: 'Który wiek przypada na rok 1791 (uchwalenie Konstytucji 3 maja)?', options: ['XVIII wiek', 'XVII wiek', 'XIX wiek'], answer: 0, exp: 'Lata 1701–1800 należą do XVIII wieku.' }
+      ]
+    };
+  }
+
+  return {
+    theory: [
+      {
+        title: `1. Podstawy teoretyczne i pojęcia kluczowe: ${coreName}`,
+        content: `W lekcji "${topicTitle}" (Klasa ${grade}) poznajemy zasady działania narzędzi informatycznych, struktur danych oraz algorytmów: ${subFocus}. Zrozumienie logiki działania programu (${p1}) jest ważniejsze niż zapamiętywanie pojedynczych przycisków w interfejsie.`
+      },
+      {
+        title: `2. Tworzenie algorytmów, formuł lub kodu krok po kroku (${p2})`,
+        content: `Projektując rozwiązanie (${p2}), zawsze podziel złożony problem na mniejsze podproblemy (dekompozycja). Zwróć uwagę na poprawne typy danych, składnię poleceń, wcięcia w kodzie, kolejność wykonywania instrukcji oraz testowanie programu dla danych skrajnych.`
+      },
+      {
+        title: `3. Bezpieczeństwo cyfrowe, etyka i dobre praktyki (${p3})`,
+        content: `Każda praca przy komputerze i w sieci wymaga przestrzegania zasad cyberbezpieczeństwa, ochrony prywatności, poszanowania praw autorskich i licencji oraz higieny cyfrowej (${p3}).`
+      }
+    ],
+    comparison: {
+      headers: ['Etap pracy informatycznej', 'Zasada realizacji', 'Dobra praktyka'],
+      rows: [
+        ['Analiza problemu', p1, 'Określ dane wejściowe (input) oraz oczekiwany wynik (output)'],
+        ['Implementacja', p2, 'Stosuj czytelne nazwy zmiennych, wcięcia i właściwe formuły'],
+        ['Testowanie i bezpieczeństwo', p3, 'Sprawdź działanie na przypadkach brzegowych i dbaj o ochronę danych']
+      ]
+    },
+    formulas: [
+      { expr: `Etapy algorytmu:  Dane wejściowe (Input)  --->  Przetwarzanie  --->  Wynik (Output)`, desc: 'Uniwersalny model działania każdego programu i algorytmu' },
+      { expr: `Jednostki pamięci: 1 B = 8 bitów | 1 KB = 1024 B | 1 MB = 1024 KB | 1 GB = 1024 MB`, desc: 'Przeliczanie jednostek informacji cyfrowej' },
+      { expr: `Zakres lekcji:  ${p1}  |  ${p2}`, desc: 'Główne zagadnienia praktyczne i teoretyczne z tej lekcji' }
+    ],
+    traps: [
+      { wrong: 'Mylenie znaku przypisania (=) ze znakiem porównania równości (==) w programowaniu', right: 'Pojedynczy znak = przypisuje wartość do zmiennej, a podwójny == sprawdza, czy dwie wartości są równe' },
+      { wrong: 'Wstawianie wielu spacji zamiast tabulatorów lub wcięć akapitowych w edytorze tekstu', right: 'Wcięcia ustawiamy zawsze za pomocą linijki lub ustawień akapitu, a spacji używamy tylko pojedynczo po znakach interpunkcyjnych' },
+      { wrong: 'Brak znaku równości (=) na początku formuły w arkuszu kalkulacyjnym', right: 'Każda formuła i funkcja w arkuszu kalkulacyjnym MUSI zaczynać się od znaku =' }
+    ],
+    examples: [
+      {
+        title: `Zadanie 1 (Specyfikacja i algorytm): ${coreName}`,
+        task: `Określ dane wejściowe, wynik oraz kolejne kroki działania dla problemu z zakresu: ${p1}.`,
+        steps: [
+          '1. Dane wejściowe: Określamy, jakie dane podaje użytkownik lub z jakiego źródła pochodzą.',
+          `2. Przetwarzanie: Zapisujemy kolejne instrukcje realizujące zadanie (${p2}).`,
+          '3. Wynik: Prezentujemy przetworzone dane w czytelnej formie.'
+        ]
+      },
+      {
+        title: `Zadanie 2 (Praktyczne zastosowanie): ${p2}`,
+        task: `Wyjaśnij, jak uniknąć najczęstszych błędów składniowych i logicznych podczas pracy z: ${p2}.`,
+        steps: [
+          '1. Weryfikujemy poprawność składni, nazw funkcji, wcięć lub adresów komórek.',
+          '2. Testujemy rozwiązanie na prostych danych testowych, dla których znamy poprawny wynik.'
+        ]
+      }
+    ],
+    quiz: [
+      { q: `Czego dotyczy główna część lekcji "${coreName}"?`, options: [p1, 'Budowy pantofelka i eugleny zielonej', 'Wojny polsko-bolszewickiej z 1920 roku'], answer: 0, exp: `Lekcja "${topicTitle}" koncentruje się na zagadnieniu: ${p1}.` },
+      { q: 'Od jakiego znaku musi zaczynać się każda formuła w arkuszu kalkulacyjnym?', options: ['Od znaku równości (=)', 'Od znaku dolara ($)', 'Od średnika (;)'], answer: 0, exp: 'Każdą formułę w arkuszu kalkulacyjnym rozpoczynamy znakiem =.' },
+      { q: 'Co oznacza skrót 2FA w kontekście bezpieczeństwa w sieci?', options: ['Uwierzytelnianie dwuskładnikowe', 'Drugi format arkusza', 'Podwójny folder archiwum'], answer: 0, exp: '2FA (Two-Factor Authentication) to uwierzytelnianie dwuskładnikowe chroniące konto przed przejęciem.' }
+    ]
+  };
+}
+
+const ALL_LESSONS = [];
+Object.entries(SYLLABUS_TOPICS).forEach(([gradeStr, subjectsObj]) => {
+  const grade = Number(gradeStr);
+  Object.entries(subjectsObj).forEach(([subject, topicsArr]) => {
+    topicsArr.forEach((topicTitle, idx) => {
+      const generated = generateDomainContent(grade, subject, topicTitle, idx, topicsArr.length);
+      ALL_LESSONS.push({
+        id: `g${grade}-${subject}-${idx + 1}`.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
+        grade,
+        subject,
+        number: idx + 1,
+        totalInSubject: topicsArr.length,
+        title: topicTitle,
+        ...generated
+      });
+    });
+  });
+});
+
+document.getElementById('lock-stat-topics').textContent = `${ALL_LESSONS.length}`;
+
+let currentGrade = 8;
+let currentSubject = 'Biologia';
+let statusFilter = 'all';
+let searchTerm = '';
+let searchAllGrades = true;
+let activeLessonIdx = null;
+let masteredSet = new Set(JSON.parse(localStorage.getItem('akademia_multiwersum_mastered_v2') || '[]'));
+
+const lockScreen = document.getElementById('lock-screen');
+const lockCard = document.getElementById('lock-card');
+const lockForm = document.getElementById('lock-form');
+const passwordInput = document.getElementById('password-input');
+const lockError = document.getElementById('lock-error');
+const appContainer = document.getElementById('app-container');
+
+if (localStorage.getItem('akademia_multiwersum_unlocked_v2') === 'true') {
+  unlockSuccess();
+}
+
+function clearPasswordInput() {
+  passwordInput.value = '';
+  lockError.classList.add('hidden');
+  passwordInput.focus();
+}
+
+lockForm.addEventListener('submit', function(e) {
+  e.preventDefault();
+  if (passwordInput.value.trim() === '2812') {
+    localStorage.setItem('akademia_multiwersum_unlocked_v2', 'true');
+    unlockSuccess();
+  } else {
+    lockError.classList.remove('hidden');
+    lockCard.classList.remove('animate-shake');
+    void lockCard.offsetWidth;
+    lockCard.classList.add('animate-shake');
+    passwordInput.value = '';
+    passwordInput.focus();
+  }
+});
+
+function unlockSuccess() {
+  lockError.classList.add('hidden');
+  lockScreen.classList.add('hidden');
+  appContainer.classList.remove('hidden');
+  initApp();
+}
+
+function lockSession() {
+  localStorage.removeItem('akademia_multiwersum_unlocked_v2');
+  passwordInput.value = '';
+  appContainer.classList.add('hidden');
+  lockScreen.classList.remove('hidden');
+  passwordInput.focus();
+}
+
+function initApp() {
+  renderGradeSelector();
+  ensureValidSubject();
+  renderSubjectSelector();
+  renderCatalog();
+  updateProgressUI();
+}
+
+function renderGradeSelector() {
+  const container = document.getElementById('grade-selector');
+  const grades = [3, 4, 5, 6, 7, 8];
+  container.innerHTML = grades.map(g => {
+    const count = ALL_LESSONS.filter(l => l.grade === g).length;
+    const isActive = currentGrade === g && !(searchTerm && searchAllGrades);
+    const activeCls = isActive
+      ? 'bg-gradient-to-r from-emerald-400 to-teal-300 text-slate-950 font-extrabold border-emerald-300 shadow-lg shadow-emerald-500/20'
+      : 'bg-slate-950/80 hover:bg-slate-900 text-slate-300 border-white/10 font-bold';
+    return `
+      <button onclick="selectGrade(${g})" class="py-2 px-2.5 rounded-2xl border text-center transition cursor-pointer ${activeCls}">
+        <div class="font-display text-xs sm:text-sm">Klasa ${g}</div>
+        <div class="text-[10px] mono opacity-80">${count} tem.</div>
+      </button>
+    `;
+  }).join('');
+}
+
+function ensureValidSubject() {
+  const subjects = Object.keys(SYLLABUS_TOPICS[currentGrade]);
+  if (!subjects.includes(currentSubject)) {
+    currentSubject = subjects[0];
+  }
+}
+
+function renderSubjectSelector() {
+  const container = document.getElementById('subject-selector');
+  const subjects = Object.keys(SYLLABUS_TOPICS[currentGrade]);
+  container.innerHTML = subjects.map(subj => {
+    const m = MENTORS[subj];
+    const lessons = ALL_LESSONS.filter(l => l.grade === currentGrade && l.subject === subj);
+    const done = lessons.filter(l => masteredSet.has(l.id)).length;
+    const isActive = currentSubject === subj && !(searchTerm && searchAllGrades);
+    const pct = lessons.length > 0 ? Math.round((done / lessons.length) * 100) : 0;
+
+    return `
+      <button
+        onclick="selectSubject('${subj}')"
+        style="${isActive ? `border-color: ${m.accent}; box-shadow: 0 10px 28px -12px ${m.accent}66;` : ''}"
+        class="w-full text-left p-3 rounded-2xl border transition cursor-pointer ${isActive ? 'bg-slate-900/95 text-white' : 'bg-slate-950/65 hover:bg-slate-900/80 border-white/10 text-slate-300'}"
+      >
+        <div class="flex items-center justify-between gap-2 mb-1.5">
+          <div class="flex items-center gap-2.5 min-w-0">
+            <span class="text-lg shrink-0">${m.avatar}</span>
+            <div class="min-w-0">
+              <div class="text-xs sm:text-sm font-extrabold truncate">${subj}</div>
+              <div class="text-[10px] text-slate-400 truncate">${m.show}</div>
+            </div>
+          </div>
+          <span class="mono text-[11px] font-bold px-2 py-0.5 rounded-full bg-slate-950 border border-white/10" style="color: ${m.accent}">
+            ${done}/${lessons.length}
+          </span>
+        </div>
+        <div class="w-full h-1.5 bg-slate-950 rounded-full overflow-hidden">
+          <div class="h-full rounded-full transition-all duration-300" style="width: ${pct}%; background-color: ${m.accent}"></div>
+        </div>
+      </button>
+    `;
+  }).join('');
+}
+
+function selectGrade(g) {
+  currentGrade = g;
+  if (searchAllGrades && searchTerm) {
+    searchTerm = '';
+    document.getElementById('sidebar-search').value = '';
+  }
+  ensureValidSubject();
+  renderGradeSelector();
+  renderSubjectSelector();
+  backToTopics();
+}
+
+function selectSubject(subj) {
+  currentSubject = subj;
+  if (searchAllGrades && searchTerm) {
+    searchTerm = '';
+    document.getElementById('sidebar-search').value = '';
+  }
+  renderGradeSelector();
+  renderSubjectSelector();
+  backToTopics();
+}
+
+function setStatusFilter(filter) {
+  statusFilter = filter;
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    if (btn.dataset.filter === filter) {
+      btn.className = 'filter-btn py-1.5 px-2 rounded-xl text-[11px] font-bold transition cursor-pointer bg-indigo-500 text-white';
+    } else {
+      btn.className = 'filter-btn py-1.5 px-2 rounded-xl text-[11px] font-bold transition cursor-pointer text-slate-400 hover:text-white';
+    }
+  });
+  if (activeLessonIdx === null) {
+    renderCatalog();
+  }
+}
+
+document.getElementById('sidebar-search').addEventListener('input', e => {
+  searchTerm = e.target.value.toLowerCase().trim();
+  renderGradeSelector();
+  renderSubjectSelector();
+  backToTopics();
+});
+
+document.getElementById('search-all-grades').addEventListener('change', e => {
+  searchAllGrades = e.target.checked;
+  renderGradeSelector();
+  renderSubjectSelector();
+  if (activeLessonIdx === null) {
+    renderCatalog();
+  }
+});
+
+function resetToCatalog() {
+  searchTerm = '';
+  document.getElementById('sidebar-search').value = '';
+  setStatusFilter('all');
+  renderGradeSelector();
+  renderSubjectSelector();
+  backToTopics();
+}
+
+function getFilteredLessons() {
+  return ALL_LESSONS.map((lesson, idx) => ({ lesson, idx })).filter(({ lesson }) => {
+    const isMastered = masteredSet.has(lesson.id);
+    if (statusFilter === 'mastered' && !isMastered) return false;
+    if (statusFilter === 'unmastered' && isMastered) return false;
+
+    if (searchTerm) {
+      if (!searchAllGrades && lesson.grade !== currentGrade) return false;
+      const m = MENTORS[lesson.subject];
+      const hay = [
+        lesson.title,
+        lesson.subject,
+        `klasa ${lesson.grade}`,
+        m.show,
+        m.duo,
+        ...lesson.theory.map(t => t.title + ' ' + t.content),
+        ...lesson.formulas.map(f => f.expr + ' ' + f.desc)
+      ].join(' ').toLowerCase();
+      return hay.includes(searchTerm);
+    }
+
+    return lesson.grade === currentGrade && lesson.subject === currentSubject;
+  });
+}
+
+function renderCatalog() {
+  const banner = document.getElementById('subject-banner');
+  const heading = document.getElementById('topics-list-heading');
+  const counter = document.getElementById('topics-counter');
+  const grid = document.getElementById('topics-grid');
+
+  const items = getFilteredLessons();
+
+  if (searchTerm) {
+    banner.style.borderColor = 'rgba(129, 140, 248, 0.45)';
+    banner.innerHTML = `
+      <div class="flex flex-wrap items-center gap-2.5 mb-3">
+        <span class="px-3 py-1 rounded-full bg-indigo-500/20 border border-indigo-400/35 text-indigo-300 text-xs font-extrabold uppercase tracking-wider">
+          Wyniki Wyszukiwania
+        </span>
+        <span class="px-3 py-1 rounded-full bg-slate-950/80 border border-white/10 text-slate-300 text-xs font-semibold">
+          Zakres: ${searchAllGrades ? 'Wszystkie klasy (3–8)' : `Tylko Klasa ${currentGrade}`}
+        </span>
+      </div>
+      <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-white mb-2">
+        Szukana fraza: <span class="text-emerald-400">"${searchTerm}"</span>
+      </h2>
+      <p class="text-slate-300 text-sm sm:text-base">
+        Kliknij wybraną lekcję poniżej, aby otworzyć pełne opracowanie teoretyczne, wzory, pułapki i quiz sprawdzający.
+      </p>
+    `;
+    heading.textContent = 'Dopasowane tematy z podstawy programowej';
+  } else {
+    const m = MENTORS[currentSubject];
+    banner.style.borderColor = `${m.accent}55`;
+    banner.innerHTML = `
+      <div class="flex flex-wrap items-center gap-2.5 mb-3">
+        <span class="px-3.5 py-1 rounded-full bg-slate-950/85 border border-white/15 text-white text-xs font-extrabold">
+          Klasa ${currentGrade}
+        </span>
+        <span class="px-3.5 py-1 rounded-full text-xs font-extrabold border" style="background-color: ${m.accent}22; border-color: ${m.accent}66; color: ${m.accent}">
+          ${m.avatar} ${currentSubject}
+        </span>
+        <span class="px-3.5 py-1 rounded-full bg-slate-950/75 border border-white/10 text-slate-300 text-xs font-semibold">
+          Świat: ${m.show}
+        </span>
+      </div>
+      <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-white tracking-tight mb-2">
+        Prowadzą: <span style="color: ${m.accent}">${m.duo}</span>
+      </h2>
+      <p class="text-slate-300 text-sm sm:text-base max-w-3xl leading-relaxed">
+        Kompletny wykaz wszystkich działów i tematów z przedmiotu <strong>${currentSubject}</strong> dla klasy ${currentGrade}. Każdy temat zawiera pełną teorię na sprawdzian, tabelę porównawczą, wzory, ostrzeżenia przed pułapkami, rozwiązane zadania oraz quiz.
+      </p>
+    `;
+    heading.textContent = `Wszystkie tematy: ${currentSubject} (Klasa ${currentGrade})`;
+  }
+
+  counter.textContent = `Wyświetlono: ${items.length} tematów`;
+
+  if (items.length === 0) {
+    grid.innerHTML = `
+      <div class="col-span-full glass-panel rounded-3xl p-10 text-center">
+        <div class="text-4xl mb-3">🔭</div>
+        <h3 class="font-display text-lg font-extrabold text-white mb-1">Brak tematów spełniających kryteria</h3>
+        <p class="text-slate-400 text-sm">Zmień filtr statusu ("Wszystkie / Nieopanowane / Opanowane") lub wpisz inną frazę wyszukiwania.</p>
+      </div>
+    `;
+    return;
+  }
+
+  grid.innerHTML = items.map(({ lesson, idx }) => {
+    const m = MENTORS[lesson.subject];
+    const isDone = masteredSet.has(lesson.id);
+    return `
+      <div onclick="openLesson(${idx})" class="glass-card rounded-3xl p-5 sm:p-6 flex flex-col justify-between cursor-pointer ${isDone ? 'border-emerald-400/50' : ''}">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="mono text-[11px] font-bold px-2.5 py-1 rounded-xl bg-slate-950/90 border border-white/10" style="color: ${m.accent}">
+              ${searchTerm ? `Klasa ${lesson.grade} • ${lesson.subject} #${lesson.number}` : `Temat ${lesson.number} z ${lesson.totalInSubject}`}
+            </span>
+            ${isDone
+              ? '<span class="text-[11px] font-extrabold text-emerald-300 bg-emerald-500/20 border border-emerald-400/40 px-2.5 py-0.5 rounded-full">✓ Opanowane</span>'
+              : '<span class="text-[11px] font-semibold text-slate-400">Do nauki</span>'}
+          </div>
+
+          <h3 class="font-display text-base sm:text-lg font-extrabold text-white leading-snug mb-2.5">
+            ${lesson.title}
+          </h3>
+          <p class="text-slate-400 text-xs sm:text-sm line-clamp-2 leading-relaxed mb-4">
+            ${lesson.theory[0].content}
+          </p>
+        </div>
+
+        <div class="pt-3.5 border-t border-white/10 flex items-center justify-between text-xs">
+          <span class="text-slate-300 font-semibold truncate">${m.avatar} ${m.duo}</span>
+          <span class="font-extrabold shrink-0" style="color: ${m.accent}">Otwórz lekcję →</span>
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+function openLesson(idx) {
+  activeLessonIdx = idx;
+  const lesson = ALL_LESSONS[idx];
+  const m = MENTORS[lesson.subject];
+
+  document.getElementById('catalog-view').classList.add('hidden');
+  document.getElementById('lesson-view').classList.remove('hidden');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+
+  updateMasteredButtonUI();
+  updatePrevNextButtons();
+
+  const theoryHtml = lesson.theory.map(sec => `
+    <div class="glass-panel rounded-3xl p-5 sm:p-7 space-y-2.5">
+      <h4 class="font-display text-base sm:text-lg font-extrabold text-white">${sec.title}</h4>
+      <p class="text-slate-300 text-sm sm:text-base leading-relaxed whitespace-pre-line">${sec.content}</p>
+    </div>
+  `).join('');
+
+  const tableHtml = `
+    <div class="glass-panel rounded-3xl overflow-hidden">
+      <div class="px-5 sm:px-7 py-4 border-b border-white/10 bg-slate-950/60 flex items-center justify-between">
+        <span class="font-display text-sm sm:text-base font-extrabold text-amber-300">📊 Zestawienie porównawcze i kluczowe zależności</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+          <thead>
+            <tr class="border-b border-white/10 bg-slate-950/40 text-slate-300">
+              ${lesson.comparison.headers.map(h => `<th class="py-3 px-4 sm:px-6 font-extrabold">${h}</th>`).join('')}
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-white/10 text-slate-300">
+            ${lesson.comparison.rows.map(row => `
+              <tr class="hover:bg-white/[0.02]">
+                ${row.map((cell, cIdx) => `<td class="py-3 px-4 sm:px-6 ${cIdx === 0 ? 'font-bold text-white' : ''}">${cell}</td>`).join('')}
+              </tr>
+            `).join('')}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  `;
+
+  const formulasHtml = lesson.formulas.map(f => `
+    <div class="rounded-2xl bg-slate-950/85 border border-emerald-400/25 p-4 space-y-1">
+      <div class="mono text-xs sm:text-sm font-bold text-emerald-300">${f.expr}</div>
+      <div class="text-xs text-slate-400">${f.desc}</div>
+    </div>
+  `).join('');
+
+  const trapsHtml = lesson.traps.map(tr => `
+    <div class="rounded-2xl bg-slate-950/85 border border-rose-400/30 p-4 space-y-2 text-xs sm:text-sm">
+      <div class="text-rose-300 font-semibold"><span class="font-extrabold">❌ Błędnie:</span> ${tr.wrong}</div>
+      <div class="text-emerald-300 font-semibold"><span class="font-extrabold">✅ Poprawnie:</span> ${tr.right}</div>
+    </div>
+  `).join('');
+
+  const examplesHtml = lesson.examples.map(ex => `
+    <div class="glass-panel rounded-3xl p-5 sm:p-7 space-y-3">
+      <div class="text-xs font-extrabold uppercase tracking-wider text-amber-300">${ex.title}</div>
+      <div class="text-sm sm:text-base font-bold text-white leading-relaxed">${ex.task}</div>
+      <div class="rounded-2xl bg-slate-950/90 border border-white/10 p-4 space-y-2 mono text-xs sm:text-sm text-slate-200">
+        ${ex.steps.map(st => `<div class="leading-relaxed">${st}</div>`).join('')}
+      </div>
+    </div>
+  `).join('');
+
+  const quizHtml = lesson.quiz.map((qItem, qIdx) => `
+    <div class="glass-panel rounded-3xl p-5 sm:p-7 space-y-3.5">
+      <div class="font-display font-extrabold text-white text-sm sm:text-base">${qIdx + 1}. ${qItem.q}</div>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+        ${qItem.options.map((opt, oIdx) => `
+          <button
+            onclick="answerQuiz(${idx}, ${qIdx}, ${oIdx})"
+            id="q-btn-${qIdx}-${oIdx}"
+            class="text-left px-4 py-3 rounded-2xl bg-slate-950/90 hover:bg-slate-800 border border-white/15 text-xs sm:text-sm text-slate-200 font-semibold transition cursor-pointer"
+          >
+            ${opt}
+          </button>
+        `).join('')}
+      </div>
+      <div id="q-fb-${qIdx}" class="hidden text-xs sm:text-sm rounded-2xl p-3.5 leading-relaxed"></div>
+    </div>
+  `).join('');
+
+  document.getElementById('lesson-body').innerHTML = `
+    <div class="glass-panel rounded-3xl p-6 sm:p-8" style="border-color: ${m.accent}66">
+      <div class="flex flex-wrap items-center gap-2 mb-3">
+        <span class="px-3 py-1 rounded-full bg-slate-950/90 border border-white/15 text-white text-xs font-extrabold">Klasa ${lesson.grade}</span>
+        <span class="px-3 py-1 rounded-full text-xs font-extrabold border" style="background-color: ${m.accent}22; border-color: ${m.accent}66; color: ${m.accent}">
+          ${m.avatar} ${lesson.subject}
+        </span>
+        <span class="mono px-3 py-1 rounded-full bg-slate-950/80 border border-white/10 text-slate-300 text-xs font-bold">
+          Temat ${lesson.number} / ${lesson.totalInSubject}
+        </span>
+      </div>
+      <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-snug mb-2">
+        ${lesson.title}
+      </h2>
+      <div class="text-xs sm:text-sm text-slate-300 font-semibold">
+        Mentorzy: <strong style="color: ${m.accent}">${m.duo}</strong> (${m.show})
+      </div>
+    </div>
+
+    <nav class="glass-panel rounded-2xl p-3 flex flex-wrap gap-2 text-xs font-bold">
+      <a href="#sec-intro" class="px-3 py-1.5 rounded-xl bg-slate-950/80 hover:bg-indigo-500/25 text-slate-300 hover:text-white transition">1. Wstęp mentorów</a>
+      <a href="#sec-theory" class="px-3 py-1.5 rounded-xl bg-slate-950/80 hover:bg-indigo-500/25 text-slate-300 hover:text-white transition">2. Pełna teoria</a>
+      <a href="#sec-formulas" class="px-3 py-1.5 rounded-xl bg-slate-950/80 hover:bg-indigo-500/25 text-slate-300 hover:text-white transition">3. Ściągawka i pułapki</a>
+      <a href="#sec-examples" class="px-3 py-1.5 rounded-xl bg-slate-950/80 hover:bg-indigo-500/25 text-slate-300 hover:text-white transition">4. Zadania krok po kroku</a>
+      <a href="#sec-quiz" class="px-3 py-1.5 rounded-xl bg-slate-950/80 hover:bg-indigo-500/25 text-slate-300 hover:text-white transition">5. Mini-Quiz</a>
+    </nav>
+
+    <section id="sec-intro" class="space-y-3">
+      <div class="glass-panel rounded-3xl p-5 flex items-start gap-3.5" style="border-left: 4px solid ${m.accent}">
+        <div class="text-2xl shrink-0 mt-0.5">${m.iconA}</div>
+        <div>
+          <div class="text-xs font-extrabold uppercase tracking-wider mb-1" style="color: ${m.accent}">${m.speakerA}</div>
+          <p class="text-slate-200 text-sm sm:text-base leading-relaxed">${m.styleA}</p>
+        </div>
+      </div>
+      <div class="glass-panel rounded-3xl p-5 flex items-start gap-3.5" style="border-left: 4px solid #818cf8">
+        <div class="text-2xl shrink-0 mt-0.5">${m.iconB}</div>
+        <div>
+          <div class="text-xs font-extrabold uppercase tracking-wider text-indigo-300 mb-1">${m.speakerB}</div>
+          <p class="text-slate-200 text-sm sm:text-base leading-relaxed">${m.styleB}</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sec-theory" class="space-y-4">
+      <h3 class="font-display text-sm font-extrabold uppercase tracking-wider text-indigo-300">Pełna teoria na sprawdzian (krok po kroku)</h3>
+      ${theoryHtml}
+      ${tableHtml}
+    </section>
+
+    <section id="sec-formulas" class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+      <div class="glass-panel rounded-3xl p-6 space-y-3 border-emerald-400/30">
+        <div class="font-display text-base font-extrabold text-emerald-400 flex items-center gap-2">
+          <span>📐</span> Ściągawka: Wzory, Reguły i Pojęcia Kluczowe
+        </div>
+        <div class="space-y-2.5">${formulasHtml}</div>
+      </div>
+
+      <div class="glass-panel rounded-3xl p-6 space-y-3 border-rose-400/30">
+        <div class="font-display text-base font-extrabold text-rose-400 flex items-center gap-2">
+          <span>🚨</span> Pułapki na sprawdzianie (Na tym nauczyciele łapią!)
+        </div>
+        <div class="space-y-2.5">${trapsHtml}</div>
+      </div>
+    </section>
+
+    <section id="sec-examples" class="space-y-4">
+      <h3 class="font-display text-sm font-extrabold uppercase tracking-wider text-amber-300">Zadania rozwiązane krok po kroku</h3>
+      ${examplesHtml}
+    </section>
+
+    <section id="sec-quiz" class="space-y-4">
+      <h3 class="font-display text-sm font-extrabold uppercase tracking-wider text-emerald-400">Sprawdź się! Mini-Quiz przed sprawdzianem</h3>
+      ${quizHtml}
+    </section>
+  `;
+}
+
+function updatePrevNextButtons() {
+  if (activeLessonIdx === null) return;
+  const lesson = ALL_LESSONS[activeLessonIdx];
+  const sameGroup = ALL_LESSONS.map((l, i) => ({ l, i })).filter(({ l }) => l.grade === lesson.grade && l.subject === lesson.subject);
+  const pos = sameGroup.findIndex(x => x.i === activeLessonIdx);
+
+  const prevBtn = document.getElementById('prev-lesson-btn');
+  const nextBtn = document.getElementById('next-lesson-btn');
+  prevBtn.disabled = pos <= 0;
+  nextBtn.disabled = pos === -1 || pos >= sameGroup.length - 1;
+}
+
+function navigateLesson(dir) {
+  if (activeLessonIdx === null) return;
+  const lesson = ALL_LESSONS[activeLessonIdx];
+  const sameGroup = ALL_LESSONS.map((l, i) => ({ l, i })).filter(({ l }) => l.grade === lesson.grade && l.subject === lesson.subject);
+  const pos = sameGroup.findIndex(x => x.i === activeLessonIdx);
+  const target = sameGroup[pos + dir];
+  if (target) {
+    openLesson(target.i);
+  }
+}
+
+function answerQuiz(lessonIdx, qIdx, chosenIdx) {
+  const qItem = ALL_LESSONS[lessonIdx].quiz[qIdx];
+  const isCorrect = chosenIdx === qItem.answer;
+
+  qItem.options.forEach((_, idx) => {
+    const btn = document.getElementById(`q-btn-${qIdx}-${idx}`);
+    btn.disabled = true;
+    btn.classList.remove('hover:bg-slate-800', 'cursor-pointer');
+    if (idx === qItem.answer) {
+      btn.classList.remove('bg-slate-950/90', 'border-white/15');
+      btn.classList.add('bg-emerald-500/25', 'border-emerald-400', 'text-emerald-200', 'font-extrabold');
+    } else if (idx === chosenIdx && !isCorrect) {
+      btn.classList.remove('bg-slate-950/90', 'border-white/15');
+      btn.classList.add('bg-rose-500/25', 'border-rose-400', 'text-rose-200');
+    }
+  });
+
+  const fb = document.getElementById(`q-fb-${qIdx}`);
+  fb.classList.remove('hidden');
+  if (isCorrect) {
+    fb.className = 'text-xs sm:text-sm rounded-2xl p-3.5 bg-emerald-500/15 border border-emerald-400/40 text-emerald-200 leading-relaxed';
+    fb.innerHTML = `<strong>✅ Dobrze!</strong> ${qItem.exp}`;
+  } else {
+    fb.className = 'text-xs sm:text-sm rounded-2xl p-3.5 bg-rose-500/15 border border-rose-400/40 text-rose-200 leading-relaxed';
+    fb.innerHTML = `<strong>❌ Błąd!</strong> ${qItem.exp}`;
+  }
+}
+
+function backToTopics() {
+  activeLessonIdx = null;
+  document.getElementById('lesson-view').classList.add('hidden');
+  document.getElementById('catalog-view').classList.remove('hidden');
+  renderCatalog();
+  updateProgressUI();
+}
+
+function toggleMastered() {
+  if (activeLessonIdx === null) return;
+  const id = ALL_LESSONS[activeLessonIdx].id;
+  if (masteredSet.has(id)) {
+    masteredSet.delete(id);
+  } else {
+    masteredSet.add(id);
+  }
+  localStorage.setItem('akademia_multiwersum_mastered_v2', JSON.stringify([...masteredSet]));
+  updateMasteredButtonUI();
+  updateProgressUI();
+  renderSubjectSelector();
+}
+
+function updateMasteredButtonUI() {
+  if (activeLessonIdx === null) return;
+  const id = ALL_LESSONS[activeLessonIdx].id;
+  const btn = document.getElementById('toggle-mastered-btn');
+  if (masteredSet.has(id)) {
+    btn.className = 'inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold border transition cursor-pointer bg-emerald-500/25 border-emerald-400 text-emerald-300';
+    btn.innerHTML = '✓ Opanowane na sprawdzian';
+  } else {
+    btn.className = 'inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold border transition cursor-pointer glass-panel hover:border-emerald-400/50 text-slate-200';
+    btn.innerHTML = 'Oznacz jako opanowane na sprawdzian';
+  }
+}
+
+function updateProgressUI() {
+  const total = ALL_LESSONS.length;
+  const done = masteredSet.size;
+  const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+  document.getElementById('global-progress-text').textContent = `${done} / ${total} (${pct}%)`;
+  document.getElementById('global-progress-bar').style.width = `${pct}%`;
+
+  const gradeLessons = ALL_LESSONS.filter(l => l.grade === currentGrade);
+  const gradeDone = gradeLessons.filter(l => masteredSet.has(l.id)).length;
+  document.getElementById('grade-progress-badge').textContent = `Klasa ${currentGrade}: ${gradeDone}/${gradeLessons.length}`;
+}
+
+passwordInput.focus();
+</script>
+</body>
+</html>
